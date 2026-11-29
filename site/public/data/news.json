@@ -1,13 +1,61 @@
 {
-  "generated_at": "2026-11-29T08:40:46.980170+00:00",
+  "generated_at": "2026-11-29T17:43:59.808611+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
     {
+      "id": "b152263a97cb",
+      "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o",
+      "source": "BBC Sport",
+      "published_at": "2026-11-29T17:33:55+00:00",
+      "summary": "It never rains but it pours for Sunderland – and that's not just a comment on winter in the north east of England.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "ef427fcd3134",
+      "title": "McPake’s stunner helps Hearts grab slice of revenge on damaging weekend for Celtic",
+      "url": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
+      "source": "The Guardian",
+      "published_at": "2026-11-29T16:59:37+00:00",
+      "summary": "It will take a title or even trophy win for Hearts at the expense of Celtic to mean true redemption for events of May. Nonetheless, Gorgie went giddy at this success for men who swaggered in maroon. Celtic, who thumped Hearts 7-1 to rub salt into open wounds from the Scottish Pre",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "4f1dcb62887d",
+      "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o",
+      "source": "BBC Sport",
+      "published_at": "2026-11-29T15:43:50+00:00",
+      "summary": "Kiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "30cfbae79898",
+      "title": "England call up Wubben-Moy for World Cup play-off",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo",
+      "source": "BBC Sport",
+      "published_at": "2026-11-29T13:02:40+00:00",
+      "summary": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
       "id": "8f3b8f572a01",
-      "title": "Watch Saturday's Scottish Premiership highlights",
+      "title": "Watch: Saturday's Scottish Premiership highlights",
       "url": "https://www.bbc.co.uk/sport/videos/cq0k6ndr73zko",
       "source": "BBC Sport",
       "published_at": "2026-11-28T22:28:25+00:00",
@@ -31,42 +79,6 @@
       "is_injury_related": false
     },
     {
-      "id": "ec6d303da5ef",
-      "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
-      "url": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
-      "source": "The Guardian",
-      "published_at": "2026-11-28T17:32:46+00:00",
-      "summary": "Hammers beat Stoke 1-0 as Jarrod Bowen limps off Wolves held 0-0 at Lincoln; Birmingham 2-4 Bolton West Ham overcame the worrying loss of their talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under Scott Parker. A powerful Konstantinos Mav",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "6332e12bbe5f",
-      "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
-      "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
-      "source": "The Guardian",
-      "published_at": "2026-11-28T15:29:35+00:00",
-      "summary": "Steve Evans on the brink after 3-1 home defeat Swansea poised to appoint Freyr Alexandersson Ashley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the brink of being sacked. Cole, whose sole senior coaching job was in Se",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "30cfbae79898",
-      "title": "England call up Wubben-Moy for World Cup play-off",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo",
-      "source": "BBC Sport",
-      "published_at": "2026-11-28T13:41:04+00:00",
-      "summary": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": true
-    },
-    {
       "id": "677f55b62477",
       "title": "Jørgen Strand Larsen: ‘Dad and I have been best mates since I was a kid – that’s not going to change’",
       "url": "https://www.theguardian.com/football/2026/nov/28/jorgen-strand-larsen-cancer-crystal-place-father-norway",
@@ -87,18 +99,6 @@
       "summary": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.",
       "teams": [
         "Brazil"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "10abdda4fdf5",
-      "title": "Gibbs-White and Igor Jesus fire Nottingham Forest past shaky Chelsea",
-      "url": "https://www.theguardian.com/football/2026/nov/27/nottingham-forest-chelsea-premier-league-match-report",
-      "source": "The Guardian",
-      "published_at": "2026-11-27T22:10:35+00:00",
-      "summary": "Wesley Fofana, as a former Leicester player, might have expected the celebrating Nottingham Forest fans to give him a hard time. But, at the end of a week in which he invited opprobrium by making light of missing a penalty at Liverpool in an unsanctioned French interview, he endu",
-      "teams": [
-        "France"
       ],
       "is_injury_related": false
     },
@@ -187,16 +187,17 @@
       "is_injury_related": true
     },
     {
-      "id": "66b0ef57758a",
-      "title": "Football Daily | Bayern Munich go from bad to worse with own goals on and off the pitch",
-      "url": "https://www.theguardian.com/football/2026/nov/26/football-daily-newsletter-bayern-munich",
+      "id": "3343f1e0d2c7",
+      "title": "‘We are on the edge’: how Swedish league declined from summit of women’s game",
+      "url": "https://www.theguardian.com/football/2026/nov/26/damallsvenskan-swedish-league-decline-fans-attendances-media-coverage-finances",
       "source": "The Guardian",
-      "published_at": "2026-11-26T15:48:28+00:00",
-      "summary": "Sign up now! Sign up now! Sign up now? Sign up now! Bayern Munich’s 2-1 defeat to Lille was arguably the most eye-catching of Wednesday night’s Bigger Cup results, but anyone who tuned into proceedings at Stade Pierre-Mauroy will have been unsurprised by the outcome. Not so much ",
+      "published_at": "2026-11-26T11:00:32+00:00",
+      "summary": "The Damallsvenskan once mastered Europe and attracted the best players, but many are now worried for its future On 12 October 2003, Sweden stood still. The women’s football team were playing Germany in the World Cup final. TV4 set a new viewing record as almost half the nation wa",
       "teams": [
-        "Germany"
+        "Germany",
+        "Sweden"
       ],
-      "is_injury_related": true
+      "is_injury_related": false
     },
     {
       "id": "5cce90552928",
@@ -209,18 +210,6 @@
         "England"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "7855e44defc5",
-      "title": "Football Daily | Manchester City get that empty feeling as they fail to win again",
-      "url": "https://www.theguardian.com/football/2026/nov/25/manchester-city-empty-feeling-football-daily-newsletter",
-      "source": "The Guardian",
-      "published_at": "2026-11-25T15:13:01+00:00",
-      "summary": "Sign up now! Sign up now! Sign up now? Sign up now! Early in the second half of Tuesday night’s National League South match between Torquay United and Chesham, play was briefly suspended due to an ear-splitting din emitted over the Plainmoor public address system. “The game has s",
-      "teams": [
-        "France"
-      ],
-      "is_injury_related": true
     },
     {
       "id": "4a69bcaac460",
