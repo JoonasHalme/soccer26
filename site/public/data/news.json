@@ -1,21 +1,83 @@
 {
-  "generated_at": "2026-11-28T18:53:05.515040+00:00",
+  "generated_at": "2026-11-29T00:31:40.690231+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian"
+    "The Guardian",
+    "ESPN"
   ],
   "items": [
+    {
+      "id": "358dd4683b74",
+      "title": "Ready for takeoff! U.S. scores 8 to clinch Women's World Cup spot",
+      "url": "https://www.espn.com/soccer/story/_/id/50616962/united-states-clinch-women-world-cup-spot",
+      "source": "ESPN",
+      "published_at": "2026-11-29T00:03:15+00:00",
+      "summary": "The U.S. pummeled El Salvador 8-0 at Texas Health Mansfield Stadium on Friday to qualify for the 2027 Women's World Cup in Brazil.",
+      "teams": [
+        "Brazil"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "8f3b8f572a01",
+      "title": "Watch Saturday's Scottish Premiership highlights",
+      "url": "https://www.bbc.co.uk/sport/videos/cq0k6ndr73zko",
+      "source": "BBC Sport",
+      "published_at": "2026-11-28T22:28:25+00:00",
+      "summary": "Watch highlights of Saturday's Scottish Premiership games as Rangers go top by beating Falkirk, St Johnstone fire seven past Dundee United, while there are wins for Aberdeen, Kilmarnock and Motherwell.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "f4d11ad0d7a3",
+      "title": "Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson",
+      "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
+      "source": "The Guardian",
+      "published_at": "2026-11-28T18:44:38+00:00",
+      "summary": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation grows Presented with a fresh start, there is little fans can do other than hope. A great roar greeted Mauricio Pochettino as he emerged from the tunnel, a roar of welcome, a roar",
+      "teams": [
+        "Haiti",
+        "England"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "ec6d303da5ef",
       "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
       "url": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
       "source": "The Guardian",
       "published_at": "2026-11-28T17:32:46+00:00",
-      "summary": "Hammers beat Stoke 1-0 as Jarrod Bowen limps off Wolves held 0-0 at Lincoln; Birmingham 2-4 Bolton West Ham overcame the worrying loss of talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under their new manager Scott Parker. A powerful Kons",
+      "summary": "Hammers beat Stoke 1-0 as Jarrod Bowen limps off Wolves held 0-0 at Lincoln; Birmingham 2-4 Bolton West Ham overcame the worrying loss of their talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under Scott Parker. A powerful Konstantinos Mav",
       "teams": [
         "England"
       ],
       "is_injury_related": true
+    },
+    {
+      "id": "fe2037fbe031",
+      "title": "Transfer rumors, news: Fernandes still looking for way out of Man United",
+      "url": "https://www.espn.com/soccer/story/_/id/50619950/transfer-rumors-news-fernandes-manchester-united",
+      "source": "ESPN",
+      "published_at": "2026-11-28T17:10:18+00:00",
+      "summary": "Liverpool and Argentina midfielder Alexis Mac Allister is reportedly linked to a move to Real Madrid. Transfer Talk has the latest.",
+      "teams": [
+        "Argentina"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "3ecca367d33c",
+      "title": "Of the USMNT players linked to Man United, who could help?",
+      "url": "https://www.espn.com/soccer/story/_/id/50607825/usmnt-man-united-pochettino-transfers-sign-premier-league-usa",
+      "source": "ESPN",
+      "published_at": "2026-11-28T17:10:18+00:00",
+      "summary": "Now that USMNT manager Mauricio Pochettino has taken over Man United, would it make sense for USMNT players to join their ex-coach?",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": false
     },
     {
       "id": "6332e12bbe5f",
@@ -23,7 +85,7 @@
       "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
       "source": "The Guardian",
       "published_at": "2026-11-28T15:29:35+00:00",
-      "summary": "Steve Evans on the brink after 3-1 home defeat Former England full-back last coached Serie B’s Cesena Ashley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the brink of being sacked. Cole, whose sole senior coaching job ",
+      "summary": "Steve Evans on the brink after 3-1 home defeat Swansea poised to appoint Freyr Alexandersson Ashley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the brink of being sacked. Cole, whose sole senior coaching job was in Se",
       "teams": [
         "England"
       ],
@@ -134,6 +196,18 @@
       "summary": "Bosnia centre-half on learning from Chiellini and Bonucci, his club’s European ambitions and the debt he owes his refugee parents Tarik Muharemovic is proving one of the best signings of this Premier League season and there will be special resonance when his upwardly mobile Leeds",
       "teams": [
         "Bosnia & Herzegovina"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "ed572e47dfe9",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "url": "https://www.theguardian.com/football/2026/nov/27/premier-league-10-things-to-look-out-for-this-weekend",
+      "source": "The Guardian",
+      "published_at": "2026-11-27T00:00:48+00:00",
+      "summary": "Liam Delap can exploit Chelsea’s defensive woes while Senne Lammens is under pressure against Brentford Nottingham Forest’s last couple of seasons have been a story of good runs and bad runs, but it may help to know that last season’s encounters with Chelsea both presaged changes",
+      "teams": [
+        "England"
       ],
       "is_injury_related": false
     },
