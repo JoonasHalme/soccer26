@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-11-30T00:02:14.317414+00:00",
+  "generated_at": "2026-11-30T08:01:31.008561+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "b0302cac0690",
+      "title": "Underdogs Wales aim to take down 'top dogs' Norway",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o",
+      "source": "BBC Sport",
+      "published_at": "2026-11-30T05:19:59+00:00",
+      "summary": "Wales forward Mared Griffiths believes they can shock \"top dogs\" Norway in their World Cup play-off, with the first leg in Cardiff on Tuesday.",
+      "teams": [
+        "Norway"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "23a877930284",
       "title": "Has Scotland got another three-team title race on its hands?",
@@ -127,6 +139,18 @@
       "is_injury_related": false
     },
     {
+      "id": "ec6d303da5ef",
+      "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
+      "url": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+      "source": "The Guardian",
+      "published_at": "2026-11-28T17:32:46+00:00",
+      "summary": "Hammers beat Stoke 1-0 as Jarrod Bowen limps off Wolves held 0-0 at Lincoln; Birmingham 2-4 Bolton West Ham overcame the worrying loss of their talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under Scott Parker. A powerful Konstantinos Mav",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
       "id": "677f55b62477",
       "title": "Jørgen Strand Larsen: ‘Dad and I have been best mates since I was a kid – that’s not going to change’",
       "url": "https://www.theguardian.com/football/2026/nov/28/jorgen-strand-larsen-cancer-crystal-place-father-norway",
@@ -223,18 +247,6 @@
       "is_injury_related": false
     },
     {
-      "id": "d9cb9589f89d",
-      "title": "Germany's Freigang given 16-month ban over drugs test issues",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o",
-      "source": "BBC Sport",
-      "published_at": "2026-11-26T17:12:45+00:00",
-      "summary": "Germany international Laura Freigang is suspended from football for 16 months over issues relating to three drugs tests.",
-      "teams": [
-        "Germany"
-      ],
-      "is_injury_related": true
-    },
-    {
       "id": "3343f1e0d2c7",
       "title": "‘We are on the edge’: how Swedish league declined from summit of women’s game",
       "url": "https://www.theguardian.com/football/2026/nov/26/damallsvenskan-swedish-league-decline-fans-attendances-media-coverage-finances",
@@ -258,6 +270,18 @@
         "England"
       ],
       "is_injury_related": false
+    },
+    {
+      "id": "0dae2e3ace90",
+      "title": "‘It threw me off my bowling a bit’: Isobel Goodwin living dream after England callup",
+      "url": "https://www.theguardian.com/football/2026/nov/25/isobel-goodwin-england-callup-london-city-lionesses-bowling",
+      "source": "The Guardian",
+      "published_at": "2026-11-25T12:24:49+00:00",
+      "summary": "London City striker, who was playing tenpin bowling when Wiegman called, says her journey has not been easy Not many phone calls are important enough to justify Isobel Goodwin missing her turn in a game of tenpin bowling. The England head coach ringing to tell her of a first seni",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
     },
     {
       "id": "4a69bcaac460",
