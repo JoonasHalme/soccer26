@@ -1,11 +1,222 @@
 {
-  "generated_at": "2026-12-01T10:47:05.519622+00:00",
+  "generated_at": "2026-12-02T08:53:42.628937+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian",
-    "ESPN"
+    "The Guardian"
   ],
   "items": [
+    {
+      "id": "ac4782b6ae7a",
+      "title": "Australia v Colombia: second international women’s football friendly – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/02/australia-matildas-v-colombia-second-womens-international-football-friendly-live",
+      "source": "The Guardian",
+      "published_at": "2026-12-02T08:39:51+00:00",
+      "summary": "Updates from the game at GMHBA Stadium in Geelong Kick-off time is 7.35pm AEDT Any thoughts? Get in touch with an email Is Clare Wheeler the midfield’s missing piece? Followers of this blog know that I am Clare Wheeler’s No 1 Fan (I will fight Andy Harper on this), and her perfor",
+      "teams": [
+        "Australia",
+        "Colombia"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "e4f0b3e4a098",
+      "title": "Football prophecies: the grandchildren who were correctly predicted to play for their country | The Knowledge",
+      "url": "https://www.theguardian.com/football/2026/dec/02/football-prophecies-the-grandchildren-who-were-correctly-predicted-to-play-for-their-country",
+      "source": "The Guardian",
+      "published_at": "2026-12-02T08:00:25+00:00",
+      "summary": "Plus: perfectly sequential league tables, career resurrections (part II) and keepers scoring on their debuts Mail us with all of your questions and answers “I heard on commentary during Wales v Portugal that Harry Wilson’s grandad put a £50 bet on his grandson playing for the nat",
+      "teams": [
+        "Portugal",
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "6b8267851c2b",
+      "title": "Lack of cutting edge proves costly for 'surprised' Scotland",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-02T07:11:04+00:00",
+      "summary": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
+      "teams": [
+        "Scotland",
+        "Sweden"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "24aa5de2cf22",
+      "title": "Title race, Tynecastle teaser & tight margins - Premiership key issues",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr86876121z2o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-02T06:57:05+00:00",
+      "summary": "All 12 Scottish Premiership sides are involved in Wednesday evening games, but what are the key issues at the top and bottom of the table?",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "7ed30d94b0ee",
+      "title": "Sluggish USWNT loses 1-0 to Jamaica: What went wrong, and what does it mean for the World Cup?",
+      "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
+      "source": "The Guardian",
+      "published_at": "2026-12-02T04:13:06+00:00",
+      "summary": "A fantastic Jamaica performance saw the Reggae Girlz get their first-ever goal and win against the US A well-organized, composed Jamaica side scored their first-ever goal against the US, and the home side’s late push for an equalizer never bore fruit as Emma Hayes’ side shockingl",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "943dbbfd2c7b",
+      "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-01T22:51:38+00:00",
+      "summary": "Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
+      "teams": [
+        "Spain"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "93f123941c1d",
+      "title": "Bullish Wilkinson says Wales can still reach World Cup",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-01T22:35:45+00:00",
+      "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
+      "teams": [
+        "Norway"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "9c0bbab26ed8",
+      "title": "Scotland beaten by Sweden in World Cup play-off first leg",
+      "url": "https://www.bbc.co.uk/sport/videos/c3wy0pqzv992o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-01T22:21:46+00:00",
+      "summary": "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden.",
+      "teams": [
+        "Scotland",
+        "Sweden"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "75040dcdc9fd",
+      "title": "Thomas-Asante keeps up Coventry’s home comforts against stalling Ipswich",
+      "url": "https://www.theguardian.com/football/2026/dec/01/coventry-ipswich-premier-league-match-report",
+      "source": "The Guardian",
+      "published_at": "2026-12-01T22:05:03+00:00",
+      "summary": "On the eve of this match, Gary O’Neil described how man-marking Frank Lampard was a thankless task as a midfielder, and on the sidelines the Coventry head coach again got the better of his opposite number, the pair the Premier League’s only English managers. Brandon Thomas-Asante",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "7177880b0ae7",
+      "title": "Norway comeback sinks Wales in World Cup play-off",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko",
+      "source": "BBC Sport",
+      "published_at": "2026-12-01T21:39:47+00:00",
+      "summary": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
+      "teams": [
+        "Norway"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "ebf3d55fed14",
+      "title": "Have England made most of lengthy World Cup qualification?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-01T21:38:17+00:00",
+      "summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "1fe033244248",
+      "title": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
+      "url": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+      "source": "The Guardian",
+      "published_at": "2026-12-01T19:09:55+00:00",
+      "summary": "Ukraine 0-4 England (Olkhova 45og, Russo 63, Stanway 80 83) Stanway brace all but ensures place at Brazil 2027 England are 90 minutes away from securing their place at the Brazil World Cup, with Sarina Wiegman’s side taking a commanding four-goal&nbsp;lead over Ukraine into the s",
+      "teams": [
+        "Brazil",
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "a5168b5a3562",
+      "title": "Manager ins and outs - 2026-27",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-01T18:16:46+00:00",
+      "summary": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
+      "teams": [
+        "Scotland",
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "a52605b0ccaa",
+      "title": "Son of Celtic’s main shareholder uses AGM to launch stinging attack on Rodgers",
+      "url": "https://www.theguardian.com/football/2026/dec/01/son-of-celtics-main-shareholder-uses-agm-to-launch-stinging-attack-on-rodgers",
+      "source": "The Guardian",
+      "published_at": "2026-12-01T17:26:13+00:00",
+      "summary": "Ross Desmond calls former manager ‘disingenuous’ Furious Celtic shareholders accuse board of arrogance The son of Celtic’s main shareholder has used the club’s annual general meeting to launch a stinging attack on Brendan Rodgers. Ross Desmond, whose father, Dermot, owns about 30",
+      "teams": [
+        "Scotland",
+        "Saudi Arabia"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "145b4f4ea822",
+      "title": "Rodgers fostered division at Celtic for own ends, claims Desmond",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck4gn424qr3jo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-01T17:12:13+00:00",
+      "summary": "Ross Desmond claims Brendan Rodgers was in talks over a move to Saudi Arabia before resigning as Celtic manager and deliberately sowing division between fans and the board to hasten his departure last year.",
+      "teams": [
+        "Saudi Arabia"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "9752e2e8d8ec",
+      "title": "Football Daily | Another reign of error ends under Ratcliffe at Manchester United",
+      "url": "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-manchester-united-football-daily-newsletter",
+      "source": "The Guardian",
+      "published_at": "2026-12-01T15:59:19+00:00",
+      "summary": "Sign up now! Sign up now! Sign up now? Sign up now! Another day, another high-profile departure at Manchester United. Jason Wilcox’s glittering tenure as director of football is over, but he leaves them with a squad tailor-made for a relegation battle and all the upward momentum ",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "60ca6718e016",
+      "title": "‘It gives motivation to other girls’: Malawi ready to scorch a trail at the 2027 World Cup",
+      "url": "https://www.theguardian.com/football/2026/dec/01/malawi-ready-to-scorch-a-trail-at-2027-womens-world-cup",
+      "source": "The Guardian",
+      "published_at": "2026-12-01T11:27:38+00:00",
+      "summary": "Last year the Scorchers needed a playoff to make their first Wafcon. Next year they’ll be on the global stage in Brazil There is anticipation in the air. Malawi are only seven months away from playing at the Women’s World Cup and on 11 December they will learn who they will face ",
+      "teams": [
+        "Brazil",
+        "Morocco"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "0dd802dfa008",
       "title": "Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy",
@@ -19,57 +230,6 @@
       "is_injury_related": false
     },
     {
-      "id": "e660cb101a0e",
-      "title": "USWNT World Cup squad projection: who will Emma Hayes take to Brazil?",
-      "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-womens-world-cup-squad-projection-roster",
-      "source": "The Guardian",
-      "published_at": "2026-12-01T10:00:20+00:00",
-      "summary": "Now that the US have officially qualified for the World Cup, we have a first look at who could be on the squad The United States’ place in next summer’s Women’s World Cup is now official. As a result, head coach Emma Hayes is facing some difficult squad decisions. She can enjoy m",
-      "teams": [
-        "Brazil",
-        "USA"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "de2ec699169d",
-      "title": "Concacaf W Championship: How USWNT qualified for World Cup, matchups, format",
-      "url": "https://www.espn.com/soccer/story/_/id/50474392/concacaf-w-championship-uswnt-world-cup-qualification",
-      "source": "ESPN",
-      "published_at": "2026-12-01T08:45:10+00:00",
-      "summary": "The United States sealed its place at the 2027 Women's World Cup with a victory at the Concacaf W Championship. Here's everything you need to know.",
-      "teams": [
-        "USA"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "99869a8b690a",
-      "title": "Podcast: Celtic's civil war and Swede dreams for Scotland",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqrbg2",
-      "source": "BBC Sport",
-      "published_at": "2026-12-01T08:00:00+00:00",
-      "summary": "Celtic's AGM showdown, Scotland's Swedish test and the Pars' promotion push.",
-      "teams": [
-        "Scotland",
-        "Sweden"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "176feb15508d",
-      "title": "Kyra Cooney-Cross braces for ‘emotional’ Matildas homecoming after mother’s death",
-      "url": "https://www.theguardian.com/football/2026/dec/01/arsenal-kyra-cooney-cross-matildas-emotional-homecoming-vs-colombia-mother-cancer",
-      "source": "The Guardian",
-      "published_at": "2026-12-01T07:06:22+00:00",
-      "summary": "Midfielder to play in home town for first time since her mother died Australia host Colombia in second friendly in Geelong on 11 December Kyra Cooney-Cross is steeling herself for an emotional homecoming with the Matildas in front of dozens of family and friends. The Arsenal youn",
-      "teams": [
-        "Australia",
-        "Colombia"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "3ca739e897b2",
       "title": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
       "url": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
@@ -78,18 +238,6 @@
       "summary": "After losing seemingly unassailable lead, Uppsala team’s dramatic last-day redemption seals first championship to leave rivals Hammarby disconsolate As the news came through that the final whistle had gone in Västerås, Sirius’s players rushed towards the away end like a giant dar",
       "teams": [
         "Sweden"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "cb8316f380ba",
-      "title": "Can Wales shock Grainger in World Cup play-off?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-01T04:29:25+00:00",
-      "summary": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
-      "teams": [
-        "Norway"
       ],
       "is_injury_related": false
     },
@@ -107,43 +255,6 @@
       "is_injury_related": false
     },
     {
-      "id": "0a495d8d81a2",
-      "title": "FIFA to begin first phase of Women's World Cup ticket sales Dec. 1",
-      "url": "https://www.espn.com/soccer/story/_/id/50646952/fifa-women-world-cup-ticket-sales-starts",
-      "source": "ESPN",
-      "published_at": "2026-11-30T22:16:15+00:00",
-      "summary": "FIFA said its received over 1 million \"expressions of interest\" in purchasing tickets for the 2027 Women's World Cup, with sales set to begin on Dec. 1 for next year's tournament in Brazil.",
-      "teams": [
-        "Brazil"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "8ddaffc9d021",
-      "title": "Bayern hope Olise, Díaz can ease injury crisis - Kompany",
-      "url": "https://www.espn.com/soccer/story/_/id/50644406/bayern-munich-michael-olise-luis-diaz-vincent-kompany",
-      "source": "ESPN",
-      "published_at": "2026-11-30T22:16:15+00:00",
-      "summary": "Vincent Kompany is hoping Michael Olise and Luis Díaz are both available for Tuesday night's round of 16 German Cup tie against Hertha Berlin at Allianz Arena.",
-      "teams": [
-        "Germany"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "d51f55207ae2",
-      "title": "A World Cup walkover? Five big questions before England’s playoff against Ukraine",
-      "url": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
-      "source": "The Guardian",
-      "published_at": "2026-11-30T19:20:01+00:00",
-      "summary": "The Lionesses are firm favourites but Sarina Wiegman has much to ponder as injuries have opened the door for less experienced players Without wanting to be disrespectful to Ukraine, how have we ended up in a position where the 2023 World Cup runners-up and reigning European champ",
-      "teams": [
-        "Spain",
-        "England"
-      ],
-      "is_injury_related": true
-    },
-    {
       "id": "077e74ad3194",
       "title": "The making of Yassir Zabiri: how Racing Santander found La Liga’s latest sensation",
       "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
@@ -157,90 +268,6 @@
       "is_injury_related": false
     },
     {
-      "id": "d660116795de",
-      "title": "Returning Grainger aims to prolong Wales' World Cup wait",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o",
-      "source": "BBC Sport",
-      "published_at": "2026-11-30T16:42:14+00:00",
-      "summary": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup but now wants to end their hopes as Norway boss.",
-      "teams": [
-        "Norway"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "0508952d846a",
-      "title": "Nice are enjoying a revival, but fans are still staying away",
-      "url": "https://www.theguardian.com/football/2026/nov/30/ligue-1-nice-revival-season-fans-big-games",
-      "source": "The Guardian",
-      "published_at": "2026-11-30T15:41:20+00:00",
-      "summary": "Six wins in the past eight league matches has left the president frustrated that fans only show up for big games By Get French Football News Nice’s 4-1 win against Troyes on Saturday was their sixth in eight league games, matching the number of wins achieved in their previous 36 ",
-      "teams": [
-        "France"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "12e08dd7ddcf",
-      "title": "Attempted murder investigation into Marseille violence",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko",
-      "source": "BBC Sport",
-      "published_at": "2026-11-30T14:48:06+00:00",
-      "summary": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
-      "teams": [
-        "France"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "bef20b5bde7c",
-      "title": "Hamburg ‘zombie’ Mario Vuskovic finally returns from doping ban to deny Bayern",
-      "url": "https://www.theguardian.com/football/2026/nov/30/bundesliga-hamburg-mario-vuskovic-doping-ban-return-bayern-munich",
-      "source": "The Guardian",
-      "published_at": "2026-11-30T13:25:23+00:00",
-      "summary": "Croatian defender spent four years out after testing positive for EPO and said the Bayern game was biggest of his life As the final whistle went an overwhelming wave of tiredness, relief and happiness washed over Mario Vuskovic. That might be considered normal when securing a goa",
-      "teams": [
-        "Croatia"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "d3373c3c2ea1",
-      "title": "Cuthbert seeks golf with Murray & relishing Scotland's underdog status",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmd6136xyq19o",
-      "source": "BBC Sport",
-      "published_at": "2026-11-30T11:30:21+00:00",
-      "summary": "Erin Cuthbert has ambitions to reach the Women's World Cup with Scotland - and to play golf with Andy Murray.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "e6f885d4ad33",
-      "title": "Police charge Hearts fan over alleged hate crime at Celtic match",
-      "url": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o",
-      "source": "BBC Sport",
-      "published_at": "2026-11-30T09:57:40+00:00",
-      "summary": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "170eca3e352c",
-      "title": "Brazil legend Neymar passes 500 career goals",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo",
-      "source": "BBC Sport",
-      "published_at": "2026-11-30T08:07:46+00:00",
-      "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
-      "teams": [
-        "Brazil"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "67f81121ba9d",
       "title": "Premier League: 10 talking points from the weekend’s action",
       "url": "https://www.theguardian.com/football/2026/nov/30/premier-league-10-talking-points-from-the-weekend-action",
@@ -249,30 +276,6 @@
       "summary": "Manchester City’s new midfield clicks into gear, Brentford race away from United and Bradley Barcola struggles Premier League table | Top scorers | Get Football Daily Manchester City left the Emirates feeling aggrieved after the big decisions went against them , but Enzo Maresca ",
       "teams": [
         "Argentina"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "b0302cac0690",
-      "title": "Underdogs Wales aim to take down 'top dogs' Norway",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o",
-      "source": "BBC Sport",
-      "published_at": "2026-11-30T05:19:59+00:00",
-      "summary": "Wales forward Mared Griffiths believes they can shock \"top dogs\" Norway in their World Cup play-off, with the first leg in Cardiff on Tuesday.",
-      "teams": [
-        "Norway"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "23a877930284",
-      "title": "Has Scotland got another three-team title race on its hands?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo",
-      "source": "BBC Sport",
-      "published_at": "2026-11-29T23:16:23+00:00",
-      "summary": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
-      "teams": [
-        "Scotland"
       ],
       "is_injury_related": false
     },
@@ -312,18 +315,6 @@
         "Brazil"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "378d5d847a7b",
-      "title": "Can Borussia Dortmund finally end their title wait? Three big questions for Bundesliga leaders",
-      "url": "https://www.theguardian.com/football/2026/nov/27/borussia-dortmund-bundesliga",
-      "source": "The Guardian",
-      "published_at": "2026-11-27T10:00:01+00:00",
-      "summary": "Niko Kovac’s team lead the way and, with Bayern Munich wounded, have a golden chance to be German champions for the first time in 15 years Borussia Dortmund’s dreams have a habit of becoming nightmares, like when they somehow handed Bayern Munich the Bundesliga title on the final",
-      "teams": [
-        "Germany"
-      ],
-      "is_injury_related": true
     },
     {
       "id": "26e0bda7dcd9",
@@ -388,30 +379,6 @@
       "is_injury_related": false
     },
     {
-      "id": "f07bcd9101c0",
-      "title": "Has a footballer had a longer career hiatus than Ronaldinho’s 11 year-gap? | The Knowledge",
-      "url": "https://www.theguardian.com/football/2026/nov/25/has-a-footballer-had-a-longer-career-hiatus-than-ronaldinhos-11-year-gap",
-      "source": "The Guardian",
-      "published_at": "2026-11-25T08:00:09+00:00",
-      "summary": "Plus: the quickest team to go from FA Cup winners to the first round and matches delayed by snowball fights Mail us with all of your questions and answers “Ronaldinho played for Ravenna, in Serie C, earlier this month. It was his first professional appearance in more than 11 year",
-      "teams": [
-        "Brazil"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "3244f5e8823e",
-      "title": "David Squires on … Pochettino flying into a storm at Manchester United. Here we go again",
-      "url": "https://www.theguardian.com/football/picture/2026/nov/24/david-squires-on-mauricio-pochettino-manchester-united-here-we-go-again",
-      "source": "The Guardian",
-      "published_at": "2026-11-24T11:31:27+00:00",
-      "summary": "Our cartoonist on a nightmare start for the Argentinian as he took charge of the Premier League’s biggest crisis club Buy this cartoon | Some of David’s favourite works And his latest book, Chaos in the Box: get it now Continue reading...",
-      "teams": [
-        "Argentina"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "1ee86a216465",
       "title": "Timothy Weah: ‘I don’t want to beg to be back in the national team’",
       "url": "https://www.theguardian.com/football/2026/nov/24/timothy-weah-i-dont-want-to-beg-to-be-back-in-the-national-team",
@@ -451,19 +418,6 @@
       "is_injury_related": false
     },
     {
-      "id": "a5168b5a3562",
-      "title": "Manager ins and outs - 2026-27",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo",
-      "source": "BBC Sport",
-      "published_at": "2026-11-22T12:02:00+00:00",
-      "summary": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
-      "teams": [
-        "Scotland",
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "dedf642de316",
       "title": "All done deals from September-November 2026",
       "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo",
@@ -474,18 +428,6 @@
         "Scotland"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "9776d7491306",
-      "title": "Netflix, Fox and the $2bn bid for the 2030 World Cup that could reshape live sports",
-      "url": "https://www.theguardian.com/football/2026/nov/18/netflix-fox-2030-world-cup-television-rights",
-      "source": "The Guardian",
-      "published_at": "2026-11-18T12:01:00+00:00",
-      "summary": "The battle for the US TV rights to the tournament will pit the traditional broadcaster against the ‘whatever-it-takes’ streamer. It could be a tipping point in the industry The awarding of broadcast rights in the United States for this year’s World Cup was a cut-price deal to avo",
-      "teams": [
-        "USA"
-      ],
-      "is_injury_related": true
     }
   ]
 }
