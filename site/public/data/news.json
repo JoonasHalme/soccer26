@@ -1,10 +1,71 @@
 {
-  "generated_at": "2026-12-04T16:55:39.931552+00:00",
+  "generated_at": "2026-12-04T23:51:28.297812+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "4c2b33dbd6bf",
+      "title": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
+      "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+      "source": "The Guardian",
+      "published_at": "2026-12-04T23:05:26+00:00",
+      "summary": "Olise strike helps Bayern reclaim top spot in Bundesliga Pobega earns Bologna 1-0 win against Roma in Serie A Bayern Munich scraped past promoted Paderborn 1-0 on Friday to ⁠reclaim top spot in the Bundesliga, with third-choice goalkeeper Sven Ulreich delivering a man of the matc",
+      "teams": [
+        "Germany"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "065a23acc185",
+      "title": "Saudi official Alalshikh to revive interest in Derby takeover",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-04T21:58:19+00:00",
+      "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
+      "teams": [
+        "Saudi Arabia"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "f3b1a19b358c",
+      "title": "Livingston come from behind to beat Raith Rovers",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-04T21:55:35+00:00",
+      "summary": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "b24d2fb3f0de",
+      "title": "‘We cannot remain silent’: Senegal protest as Morocco dominate African awards",
+      "url": "https://www.theguardian.com/football/2026/dec/04/senegal-protest-morocco-africa-awards-ceremony-caf-afcon",
+      "source": "The Guardian",
+      "published_at": "2026-12-04T18:52:35+00:00",
+      "summary": "Morocco win best team, player and coach at Caf awards Senegal had Afcon 2025 title reinstated in November Officials from Senegal’s football federation have filed a formal protest about Morocco sweeping the board at the continent’s annual awards ceremony this week. Morocco won men",
+      "teams": [
+        "Morocco",
+        "Senegal"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "860846916317",
+      "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-04T17:10:22+00:00",
+      "summary": "BBC Scotland will broadcast live television coverage of Brechin City v Dundee and Greenock Morton v Aberdeen in the fourth round of the Scottish Cup.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "0f3ab4d312e1",
       "title": "Wales ready to deliver in World Cup play-off",
@@ -108,18 +169,6 @@
       "source": "The Guardian",
       "published_at": "2026-12-04T08:00:39+00:00",
       "summary": "Former Colo-Colo prospect has swapped Chile’s top team for England’s seventh tier and has his sights set on Bradford Ángel Díaz moves from smiling face to warm embrace as effortlessly as he dances around a football field. Wimborne Town’s unlikely hero – a Chile youth internationa",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "85debc3fc3cb",
-      "title": "The Chilean 'wonderkid' at the heart of Wimborne's record FA Cup run",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw62pz5pnrdno",
-      "source": "BBC Sport",
-      "published_at": "2026-12-04T07:47:08+00:00",
-      "summary": "How has a teenage South American attacking talent, who has trained with Chile's national team, ended up playing in the seventh tier of English football?",
       "teams": [
         "England"
       ],
@@ -235,31 +284,6 @@
       "is_injury_related": true
     },
     {
-      "id": "9c0bbab26ed8",
-      "title": "Scotland beaten by Sweden in World Cup play-off first leg",
-      "url": "https://www.bbc.co.uk/sport/videos/c3wy0pqzv992o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-01T22:21:46+00:00",
-      "summary": "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden.",
-      "teams": [
-        "Scotland",
-        "Sweden"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "7177880b0ae7",
-      "title": "Norway comeback sinks Wales in World Cup play-off",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko",
-      "source": "BBC Sport",
-      "published_at": "2026-12-01T21:39:47+00:00",
-      "summary": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
-      "teams": [
-        "Norway"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "a5168b5a3562",
       "title": "Manager ins and outs - 2026-27",
       "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo",
@@ -298,15 +322,14 @@
       "is_injury_related": false
     },
     {
-      "id": "077e74ad3194",
-      "title": "The making of Yassir Zabiri: how Racing Santander found La Liga’s latest sensation",
-      "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
+      "id": "0508952d846a",
+      "title": "Nice are enjoying a revival, but fans are still staying away",
+      "url": "https://www.theguardian.com/football/2026/nov/30/ligue-1-nice-revival-season-fans-big-games",
       "source": "The Guardian",
-      "published_at": "2026-11-30T18:31:18+00:00",
-      "summary": "A chance conversation on a flight to Uruguay, a three-minute video and a loan move to northern Spain has transformed the career of the striker Lounging in his chair and chewing gum like this was no big deal, carton of milk to his right, bottle of Coca-Cola to his left, Yassir Zab",
+      "published_at": "2026-11-30T15:41:20+00:00",
+      "summary": "Six wins in the past eight league matches has left the president frustrated that fans only show up for big games By Get French Football News Nice’s 4-1 win against Troyes on Saturday was their sixth in eight league games, matching the number of wins achieved in their previous 36 ",
       "teams": [
-        "Spain",
-        "Uruguay"
+        "France"
       ],
       "is_injury_related": false
     },
@@ -395,20 +418,6 @@
         "Argentina"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "1ee86a216465",
-      "title": "Timothy Weah: ‘I don’t want to beg to be back in the national team’",
-      "url": "https://www.theguardian.com/football/2026/nov/24/timothy-weah-i-dont-want-to-beg-to-be-back-in-the-national-team",
-      "source": "The Guardian",
-      "published_at": "2026-11-24T10:00:13+00:00",
-      "summary": "Winger has not played for the USMNT since the World Cup and believes good club form is his route back into the squad This was the USMNT’s summer. By extension, it was also that of the 26 players selected by Mauricio Pochettino to represent the nation at a home World Cup. It didn’",
-      "teams": [
-        "Qatar",
-        "USA",
-        "Belgium"
-      ],
-      "is_injury_related": true
     },
     {
       "id": "58d2b952eef8",
