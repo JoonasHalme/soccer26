@@ -1,10 +1,101 @@
 {
-  "generated_at": "2026-12-06T17:01:31.152246+00:00",
+  "generated_at": "2026-12-06T23:16:42.862462+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "fbe3fd62739d",
+      "title": "Belgium or Germany await Wales in Euro 2028 qualifying",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T21:05:30+00:00",
+      "summary": "Co-hosts Wales will face the winner of the Nations League quarter-final between Belgium and Germany in Euro 2028 qualifying.",
+      "teams": [
+        "Germany",
+        "Belgium"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "b0972b1d0a98",
+      "title": "Hibs & Rangers ready for dry run before Hampden final",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T20:19:00+00:00",
+      "summary": "Hibernian and Rangers meet at Ibrox in the Scottish Premiership on Monday in a dress rehearsal for Sunday's Premier Sports Cup final.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "645c667e048e",
+      "title": "O'Neill content with NI's Euro 2028 qualifying group",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T19:25:38+00:00",
+      "summary": "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal.",
+      "teams": [
+        "Netherlands",
+        "Portugal"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "42b3030256d6",
+      "title": "Tuchel optimistic over Kane’s fitness and England’s Euro 2028 qualifying draw",
+      "url": "https://www.theguardian.com/football/2026/dec/06/england-sweden-israel-norway-euro-2028-qualifiers-graham-potter",
+      "source": "The Guardian",
+      "published_at": "2026-12-06T18:57:30+00:00",
+      "summary": "Captain expected to return for Nations League tie with Norway Three Lions could face Sweden in Euro 2028 qualifiers Thomas Tuchel expects Harry Kane to win his race against time to face Norway in March but the head coach admitted it was “painful” to see England’s in-form captain ",
+      "teams": [
+        "Sweden",
+        "Norway",
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "2aefa9dc2eca",
+      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T18:56:29+00:00",
+      "summary": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
+      "teams": [
+        "Sweden",
+        "Norway",
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "3bc3cc9077ed",
+      "title": "European football: Real Madrid held at Athletic Club after Tchouaméni sees red",
+      "url": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
+      "source": "The Guardian",
+      "published_at": "2026-12-06T18:24:13+00:00",
+      "summary": "Madrid trail Barça by eight points after 1-1 Bilbao draw Dortmund’s derby win at Schalke marred by fan clashes Real Madrid stumbled to a 1-1 draw at Athletic Club on Sunday, playing much of the game with 10 men after Aurelién Tchouaméni’s first-half dismissal. José Mourinho’s sid",
+      "teams": [
+        "Portugal"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "16405395087d",
+      "title": "Co-hosts Scotland draw Denmark & Switzerland in Euro 2028 qualifying",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwg5r4728r92o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T18:06:02+00:00",
+      "summary": "Scotland will face Denmark, Switzerland, Latvia and Malta in Euro 2028 qualifying as the co-hosts attempt to reach their own tournament.",
+      "teams": [
+        "Switzerland",
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "aee019220864",
       "title": "What does missing World Cup mean for women's football in Scotland?",
@@ -206,18 +297,6 @@
       "is_injury_related": false
     },
     {
-      "id": "df8e87c7e54c",
-      "title": "Old favourite or new face - what now for Kilmarnock?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw8dv0gzjjvvo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-04T10:50:21+00:00",
-      "summary": "After Neil McCann was sacked by Kilmarnock on Wednesday, who might the Rugby Park club turn to as they try to escape their predicament at the bottom of the Scottish Premiership?",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "c0ab847aa940",
       "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
       "url": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
@@ -228,6 +307,18 @@
         "England"
       ],
       "is_injury_related": false
+    },
+    {
+      "id": "84becd984b1f",
+      "title": "The big boys are out of the MLS playoffs – and it’s all strangely comforting",
+      "url": "https://www.theguardian.com/football/2026/dec/03/the-big-boys-are-out-of-the-mls-playoffs-and-its-all-strangely-comforting",
+      "source": "The Guardian",
+      "published_at": "2026-12-03T20:19:11+00:00",
+      "summary": "To many of us who miss the league’s old, weird ways, the recent postseason shocks feel like a warm blanket Sign up for our free newsletter here A funny thing happens when you write about sports for a living: you’re sometimes paid to stay up late with co-workers, and the ensuing w",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
     },
     {
       "id": "8d904401b278",
