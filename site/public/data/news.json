@@ -1,10 +1,62 @@
 {
-  "generated_at": "2026-12-06T07:21:13.856144+00:00",
+  "generated_at": "2026-12-06T17:01:31.152246+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "aee019220864",
+      "title": "What does missing World Cup mean for women's football in Scotland?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T11:31:32+00:00",
+      "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "57709062d69f",
+      "title": "Who has qualified for 2027 Women's World Cup?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T09:32:50+00:00",
+      "summary": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
+      "teams": [
+        "Brazil"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "ce41b2343112",
+      "title": "Wales feel the pain at someone else's party",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T08:22:02+00:00",
+      "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
+      "teams": [
+        "Norway"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "989f5b08bfe6",
+      "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
+      "url": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
+      "source": "The Guardian",
+      "published_at": "2026-12-06T08:00:50+00:00",
+      "summary": "England will have high expectations in Brazil but Sarina Wiegman needs to continue integration of younger players into the squad to excel The World Cup starts now. There may have been an inconvenient delay to England booking their place at the 2027 World Cup in Brazil, with the E",
+      "teams": [
+        "Mexico",
+        "Brazil",
+        "USA",
+        "Spain",
+        "England"
+      ],
+      "is_injury_related": true
+    },
     {
       "id": "4e208920651c",
       "title": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
@@ -17,18 +69,6 @@
         "USA"
       ],
       "is_injury_related": true
-    },
-    {
-      "id": "aa59538f8378",
-      "title": "England wrap up World Cup qualification",
-      "url": "https://www.bbc.co.uk/sounds/play/p0prqcvk",
-      "source": "BBC Sport",
-      "published_at": "2026-12-05T20:54:00+00:00",
-      "summary": "Katie Smith, Rachel Brown-Finnis & Vicki Sparks react as England qualify for World Cup.",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
     },
     {
       "id": "cacb2d1781a1",
@@ -66,19 +106,6 @@
         "Scotland"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "70174f37f35d",
-      "title": "England qualify for 2027 Women’s World Cup with cruise past Ukraine",
-      "url": "https://www.theguardian.com/football/2026/dec/05/england-ukraine-womens-world-cup-playoff-second-leg-match-report",
-      "source": "The Guardian",
-      "published_at": "2026-12-05T19:44:36+00:00",
-      "summary": "Playoff final second leg: England 3-0 Ukraine (7-0 on agg) Russo, Mead and Stanway score as Bronze gets 150th cap Tick the checkbox. England have qualified for the 2027’s Women’s World Cup and will head to Brazil to join in with next summer’s hotly anticipated football party afte",
-      "teams": [
-        "Brazil",
-        "England"
-      ],
-      "is_injury_related": true
     },
     {
       "id": "cf6cfa68300e",
@@ -155,19 +182,6 @@
       "is_injury_related": true
     },
     {
-      "id": "b24d2fb3f0de",
-      "title": "‘We cannot remain silent’: Senegal protest as Morocco dominate African awards",
-      "url": "https://www.theguardian.com/football/2026/dec/04/senegal-protest-morocco-africa-awards-ceremony-caf-afcon",
-      "source": "The Guardian",
-      "published_at": "2026-12-04T18:52:35+00:00",
-      "summary": "Morocco win best team, player and coach at Caf awards Senegal had Afcon 2025 title reinstated in November Officials from Senegal’s football federation have filed a formal protest about Morocco sweeping the board at the continent’s annual awards ceremony this week. Morocco won men",
-      "teams": [
-        "Morocco",
-        "Senegal"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "ca67bddc822a",
       "title": "How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap",
       "url": "https://www.theguardian.com/football/2026/dec/04/lucy-bronze-special-150th-england-cap",
@@ -214,18 +228,6 @@
         "England"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "84becd984b1f",
-      "title": "The big boys are out of the MLS playoffs – and it’s all strangely comforting",
-      "url": "https://www.theguardian.com/football/2026/dec/03/the-big-boys-are-out-of-the-mls-playoffs-and-its-all-strangely-comforting",
-      "source": "The Guardian",
-      "published_at": "2026-12-03T20:19:11+00:00",
-      "summary": "To many of us who miss the league’s old, weird ways, the recent postseason shocks feel like a warm blanket Sign up for our free newsletter here A funny thing happens when you write about sports for a living: you’re sometimes paid to stay up late with co-workers, and the ensuing w",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": true
     },
     {
       "id": "8d904401b278",
