@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-07T21:47:26.027766+00:00",
+  "generated_at": "2026-12-08T07:38:14.353309+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "3be6be4ae644",
+      "title": "I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko",
+      "source": "BBC Sport",
+      "published_at": "2026-12-08T06:21:47+00:00",
+      "summary": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including winning I'm a Celebrity... Get Me Out of Here!",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "c0da1309af45",
+      "title": "VAR dominates narrative in cup final dress rehearsal",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno",
+      "source": "BBC Sport",
+      "published_at": "2026-12-07T23:37:34+00:00",
+      "summary": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "a11d8fb95fa6",
+      "title": "Podcast: Rangers back on top after dramatic night at Hibs",
+      "url": "https://www.bbc.co.uk/sounds/play/p0ps0dp0",
+      "source": "BBC Sport",
+      "published_at": "2026-12-07T22:43:00+00:00",
+      "summary": "Rangers beat Hibs in an action packed night of Scottish Premiership football.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "d469b115ba06",
       "title": "Diallo faces battle to convince doubters after late entrance to race against Infantino | Nick Ames",
@@ -40,6 +76,18 @@
         "South Africa"
       ],
       "is_injury_related": false
+    },
+    {
+      "id": "e126cbe8ca16",
+      "title": "Exploitation, discontent, rebellion: the Manchester United protests go beyond football and have become a tale for our times | Jonathan Liew",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/07/manchester-united-protests-football-tale-of-our-times",
+      "source": "The Guardian",
+      "published_at": "2026-12-07T17:14:42+00:00",
+      "summary": "This is an age when people feel anger and powerlessness. It manifested this time among sports fans, but where next? If you were absolutely determined to make a joke out of it – and at English football’s most dysfunctional and ridiculed club, why would you not? – you could point o",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
     },
     {
       "id": "b189b47cbdca",
@@ -140,18 +188,6 @@
       "is_injury_related": false
     },
     {
-      "id": "6190d8ee404b",
-      "title": "Scotland start and finish qualifying against Malta",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv2d98z6lr5zo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-07T12:32:16+00:00",
-      "summary": "Scotland will start and finish their Euro 2028 qualifying campaign against Malta, with the other Group J minnows, Latvia, being the first of the four opponents to visit Hampden Park on Monday, 29 March.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "e519cb67bdfd",
       "title": "Pickford fined £86k for careless driving in Lamborghini",
       "url": "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo",
@@ -201,6 +237,22 @@
       "is_injury_related": false
     },
     {
+      "id": "5b04a86a0584",
+      "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
+      "url": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
+      "source": "The Guardian",
+      "published_at": "2026-12-07T09:00:31+00:00",
+      "summary": "How the 29 qualified countries are shaping up before Friday’s draw in Rio de Janeiro An emphatic 4-0 home win over England in June ensured automatic qualification for the world champions at their opponents’ expense. The top-ranked team only lost once in 2026, 1-0 in the away game",
+      "teams": [
+        "Brazil",
+        "USA",
+        "Germany",
+        "Spain",
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "5beb189afa50",
       "title": "Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmp3e8yvx2glo",
@@ -219,18 +271,6 @@
       "source": "BBC Sport",
       "published_at": "2026-12-07T08:02:26+00:00",
       "summary": "Watch the goals as Partick Thistle and Dunfermline Athletic share the points at the top of the Scottish Championship, Ross County stretch their League 1 lead, while Stranraer and Clyde both win at the top of League 2.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "b0972b1d0a98",
-      "title": "Hibs & Rangers ready for dry run before Hampden final",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-06T20:19:00+00:00",
-      "summary": "Hibernian and Rangers meet at Ibrox in the Scottish Premiership on Monday in a dress rehearsal for Sunday's Premier Sports Cup final.",
       "teams": [
         "Scotland"
       ],
@@ -259,18 +299,6 @@
       "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
       "teams": [
         "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "57709062d69f",
-      "title": "Who has qualified for 2027 Women's World Cup?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-06T09:32:50+00:00",
-      "summary": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
-      "teams": [
-        "Brazil"
       ],
       "is_injury_related": false
     },
@@ -312,18 +340,6 @@
       "teams": [
         "Mexico",
         "USA"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "cf6cfa68300e",
-      "title": "Wiegman building England 2.0 as World Cup beckons",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-05T19:31:15+00:00",
-      "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-      "teams": [
-        "England"
       ],
       "is_injury_related": true
     },
@@ -411,18 +427,6 @@
       "teams": [
         "Brazil",
         "Morocco"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "67f81121ba9d",
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "url": "https://www.theguardian.com/football/2026/nov/30/premier-league-10-talking-points-from-the-weekend-action",
-      "source": "The Guardian",
-      "published_at": "2026-11-30T08:00:33+00:00",
-      "summary": "Manchester City’s new midfield clicks into gear, Brentford race away from United and Bradley Barcola struggles Premier League table | Top scorers | Get Football Daily Manchester City left the Emirates feeling aggrieved after the big decisions went against them , but Enzo Maresca ",
-      "teams": [
-        "Argentina"
       ],
       "is_injury_related": false
     },
