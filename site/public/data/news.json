@@ -1,17 +1,128 @@
 {
-  "generated_at": "2026-12-08T07:38:14.353309+00:00",
+  "generated_at": "2026-12-08T20:18:58.470416+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
     {
+      "id": "a5168b5a3562",
+      "title": "Manager ins and outs - 2026-27",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-08T16:07:51+00:00",
+      "summary": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
+      "teams": [
+        "Scotland",
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "d9b535a03856",
+      "title": "Sam Kerr’s stats are consistent, so why does it feel like her star power is fading?",
+      "url": "https://www.theguardian.com/football/blog/2026/dec/08/sam-kerrs-stats-are-consistent-so-why-does-it-feel-like-her-star-power-is-fading",
+      "source": "The Guardian",
+      "published_at": "2026-12-08T14:00:41+00:00",
+      "summary": "Injury, a court case and a move to the US have all impacted the striker’s visibility but she remains a key component of the Matildas’ setup Sign up for our weekly round-up of women’s football A few minutes before the Matildas took to the field for their second friendly against Co",
+      "teams": [
+        "Colombia"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "5f7d9537393c",
+      "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
+      "url": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
+      "source": "The Guardian",
+      "published_at": "2026-12-08T12:14:00+00:00",
+      "summary": "Head coach has proved to be what the team needed, helped by Irish greats Katie McCabe and Denise O’Sullivan When the final whistle blew on Saturday at a sold-out Aviva Stadium in Dublin, tears fell, voices cracked and jubilation echoed. It was the biggest crowd for a women’s foot",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "d82712cd1138",
+      "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
+      "url": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
+      "source": "The Guardian",
+      "published_at": "2026-12-08T11:50:54+00:00",
+      "summary": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will re",
+      "teams": [
+        "Argentina"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "5d9e76bb6aa7",
+      "title": "England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
+      "url": "https://www.theguardian.com/football/audio/2026/dec/08/england-and-republic-of-ireland-book-world-cup-spots-womens-football-weekly",
+      "source": "The Guardian",
+      "published_at": "2026-12-08T10:58:16+00:00",
+      "summary": "Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to Brazil! The Lionesses secured their World Cup spot with a 7-0 aggregate win over Ukraine as Lucy Bronze celeb",
+      "teams": [
+        "Brazil",
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "5876be8c34c0",
+      "title": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
+      "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
+      "source": "The Guardian",
+      "published_at": "2026-12-08T10:25:43+00:00",
+      "summary": "New deal worth more than £300,000 a week Rice matches Saka as Arsenal’s highest-paid player Declan Rice has committed his long-term future to Arsenal after signing a lucrative new contract that will keep him at the Emirates until 2031, with the Premier League champions holding an",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "de16223edd3a",
+      "title": "East Asian football federations back Infantino re-election in blow to Tashima",
+      "url": "https://www.theguardian.com/football/2026/dec/08/east-asian-football-federations-fifa-infantino-tashima",
+      "source": "The Guardian",
+      "published_at": "2026-12-08T10:17:31+00:00",
+      "summary": "South Korea and China among eight to back Infantino Tashima planning to run against incumbent in election Eight East Asian football federations including China and North Korea said they are backing Gianni Infantino for re-election as Fifa president, in a blow to the Japanese cand",
+      "teams": [
+        "South Korea",
+        "Japan"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "28c7e3dba464",
+      "title": "Watch: Rangers go top by beating Hibs amid controversy",
+      "url": "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro",
+      "source": "BBC Sport",
+      "published_at": "2026-12-08T09:04:50+00:00",
+      "summary": "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "9c207c5cedff",
+      "title": "Listen: Rangers win, Hibs rage while Scotland have mountain to climb",
+      "url": "https://www.bbc.co.uk/sounds/play/p0ps1wjw",
+      "source": "BBC Sport",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "summary": "Penalty controversy, David Gray's Killie appointment and Scotland's Euro 2028 hopes.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "3be6be4ae644",
-      "title": "I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+      "title": "Rooney's brand could 'skyrocket' after I'm a Celebrity",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko",
       "source": "BBC Sport",
       "published_at": "2026-12-08T06:21:47+00:00",
-      "summary": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including winning I'm a Celebrity... Get Me Out of Here!",
+      "summary": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including a successful appearance on I'm a Celebrity... Get Me Out of Here!",
       "teams": [
         "England"
       ],
@@ -24,18 +135,6 @@
       "source": "BBC Sport",
       "published_at": "2026-12-07T23:37:34+00:00",
       "summary": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "a11d8fb95fa6",
-      "title": "Podcast: Rangers back on top after dramatic night at Hibs",
-      "url": "https://www.bbc.co.uk/sounds/play/p0ps0dp0",
-      "source": "BBC Sport",
-      "published_at": "2026-12-07T22:43:00+00:00",
-      "summary": "Rangers beat Hibs in an action packed night of Scottish Premiership football.",
       "teams": [
         "Scotland"
       ],
@@ -66,54 +165,6 @@
       "is_injury_related": false
     },
     {
-      "id": "5089a9da1f7d",
-      "title": "Former South Africa footballer found murdered in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-07T17:16:57+00:00",
-      "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
-      "teams": [
-        "South Africa"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "e126cbe8ca16",
-      "title": "Exploitation, discontent, rebellion: the Manchester United protests go beyond football and have become a tale for our times | Jonathan Liew",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/07/manchester-united-protests-football-tale-of-our-times",
-      "source": "The Guardian",
-      "published_at": "2026-12-07T17:14:42+00:00",
-      "summary": "This is an age when people feel anger and powerlessness. It manifested this time among sports fans, but where next? If you were absolutely determined to make a joke out of it – and at English football’s most dysfunctional and ridiculed club, why would you not? – you could point o",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "b189b47cbdca",
-      "title": "Football Daily | Amar Dedic loses his man, his head and place on the pitch in barmy 20 minutes",
-      "url": "https://www.theguardian.com/football/2026/dec/07/amar-dedic-newcastle-football-daily-newsetter",
-      "source": "The Guardian",
-      "published_at": "2026-12-07T17:07:52+00:00",
-      "summary": "Sign up now! Sign up now! Sign up now? Sign up now! Newcastle United have a long association with eccentric characters – Laurent Robert waving goodbye to fans at St James’ Park in nothing more than a pair of briefs , Temuri Ketsbaia ( one incident springs to mind) – and the club’",
-      "teams": [
-        "USA"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "c37bf5979f37",
-      "title": "Coroner apologises to family of Maddy Cusack after further delay to inquest",
-      "url": "https://www.theguardian.com/football/2026/dec/07/coroner-apologises-family-maddy-cusack-sheffield-united-delay-inquest",
-      "source": "The Guardian",
-      "published_at": "2026-12-07T15:46:00+00:00",
-      "summary": "Sheffield United player died in September 2023 Inquest to conclude in mid-February 2027 at earliest A coroner has apologised to the family of Maddy Cusack for a further delay to the inquest into the ­Sheffield&nbsp;United player’s death. The former England youth midfielder died o",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "3ff0e4addf0a",
       "title": "Cavan Sullivan and Julian Hall highlight MLS-heavy USMNT roster for Jamaica friendly",
       "url": "https://www.theguardian.com/football/2026/dec/07/usmnt-roster-jamaica-friendly-steve-cherundolo",
@@ -122,19 +173,6 @@
       "summary": "Steve Cherundolo to take charge as interim coach Match falls outside of Fifa window Only MLS and Liga MX players eligible for selection US men’s national team interim head coach Steve Cherundolo announced his 26-man roster for his side’s upcoming friendly against Jamaica in Miami",
       "teams": [
         "USA"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "6ebd92e3b4f9",
-      "title": "England goalkeeper Jordan Pickford fined £87,000 for careless driving",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/07/england-goalkeeper-jordan-pickford-fined-for-careless-driving",
-      "source": "The Guardian",
-      "published_at": "2026-12-07T14:39:50+00:00",
-      "summary": "Everton player also receives five penalty points for failing to give way in his Lamborghini supercar The England goalkeeper Jordan Pickford has been fined £87,000 for driving his Lamborghini supercar without due care and attention. The 32-year-old footballer, who plays for Everto",
-      "teams": [
-        "Jordan",
-        "England"
       ],
       "is_injury_related": false
     },
@@ -151,55 +189,6 @@
       "is_injury_related": false
     },
     {
-      "id": "bac07f1ecbbc",
-      "title": "England to host Nations League finals if Three Lions beat Norway",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-07T14:26:13+00:00",
-      "summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
-      "teams": [
-        "Norway",
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "cf5e9420163d",
-      "title": "Le Mans were in the third tier two years ago. Now they are challenging Ligue 1’s elite",
-      "url": "https://www.theguardian.com/football/2026/dec/07/le-mans-ligue-1-patrick-videira-club-france-back-to-back-promotions",
-      "source": "The Guardian",
-      "published_at": "2026-12-07T13:42:00+00:00",
-      "summary": "Patrick Videira delivered back-to-back promotions and now has his team competing with the best sides in France By Get French Football News Discussions around Le Mans tend to gravitate towards the club’s more gimmicky elements: the involvement of big-name investors such as Thibaut",
-      "teams": [
-        "France"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "6269dbf02397",
-      "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
-      "url": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
-      "source": "The Guardian",
-      "published_at": "2026-12-07T13:00:24+00:00",
-      "summary": "This year’s voting panel includes the Chelsea head coach, Sonia Bompastor, as well as former players such as Ellen White and Aïssatou Tounkara among many others It is time for our ninth edition of the best female footballers in the world and our biggest ever panel of judges have ",
-      "teams": [
-        "Japan"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "e519cb67bdfd",
-      "title": "Pickford fined £86k for careless driving in Lamborghini",
-      "url": "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-07T12:04:07+00:00",
-      "summary": "The Everton and England goalkeeper admitted driving his supercar without due care and attention.",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "ecd0045c2c70",
       "title": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmx2rg9dgw6wo",
@@ -210,18 +199,6 @@
         "England"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "c43d32b2266e",
-      "title": "Harry Kane favourite to win BBC Sports Personality of the Year as shortlist revealed",
-      "url": "https://www.theguardian.com/football/2026/dec/07/harry-kane-favourite-to-win-bbc-sports-personality-of-the-year-as-shortlist-revealed",
-      "source": "The Guardian",
-      "published_at": "2026-12-07T10:08:54+00:00",
-      "summary": "Athletes Amy Hunt and Josh Kerr are Kane’s main rivals Littler, McIlroy and Matt Weston complete six contenders Harry Kane’s bid to become only the sixth male footballer to win Sports Personality of the Year will face a double challenge from track and field, after Amy Hunt and Jo",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": true
     },
     {
       "id": "165333cc285a",
@@ -253,44 +230,6 @@
       "is_injury_related": false
     },
     {
-      "id": "5beb189afa50",
-      "title": "Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmp3e8yvx2glo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-07T08:26:52+00:00",
-      "summary": "Denmark manager Brian Riemer says they will be out for revenge over Scotland, who they will face in Euro 2028 qualifying.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "6286fb16aaaa",
-      "title": "Championship leaders Partick held - Scottish league highlights",
-      "url": "https://www.bbc.co.uk/sport/videos/cr93071yw87jo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-07T08:02:26+00:00",
-      "summary": "Watch the goals as Partick Thistle and Dunfermline Athletic share the points at the top of the Scottish Championship, Ross County stretch their League 1 lead, while Stranraer and Clyde both win at the top of League 2.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "2aefa9dc2eca",
-      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-06T18:56:29+00:00",
-      "summary": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
-      "teams": [
-        "Sweden",
-        "Norway",
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "aee019220864",
       "title": "What does missing World Cup mean for women's football in Scotland?",
       "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o",
@@ -301,34 +240,6 @@
         "Scotland"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "ce41b2343112",
-      "title": "Wales feel the pain at someone else's party",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-06T08:22:02+00:00",
-      "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
-      "teams": [
-        "Norway"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "989f5b08bfe6",
-      "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
-      "url": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
-      "source": "The Guardian",
-      "published_at": "2026-12-06T08:00:50+00:00",
-      "summary": "England will have high expectations in Brazil but Sarina Wiegman needs to continue integration of younger players into the squad to excel The World Cup starts now. There may have been an inconvenient delay to England booking their place at the 2027 World Cup in Brazil, with the E",
-      "teams": [
-        "Mexico",
-        "Brazil",
-        "USA",
-        "Spain",
-        "England"
-      ],
-      "is_injury_related": true
     },
     {
       "id": "4e208920651c",
@@ -356,16 +267,17 @@
       "is_injury_related": false
     },
     {
-      "id": "84becd984b1f",
-      "title": "The big boys are out of the MLS playoffs – and it’s all strangely comforting",
-      "url": "https://www.theguardian.com/football/2026/dec/03/the-big-boys-are-out-of-the-mls-playoffs-and-its-all-strangely-comforting",
+      "id": "96c59510f973",
+      "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
+      "url": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
       "source": "The Guardian",
-      "published_at": "2026-12-03T20:19:11+00:00",
-      "summary": "To many of us who miss the league’s old, weird ways, the recent postseason shocks feel like a warm blanket Sign up for our free newsletter here A funny thing happens when you write about sports for a living: you’re sometimes paid to stay up late with co-workers, and the ensuing w",
+      "published_at": "2026-12-05T06:00:21+00:00",
+      "summary": "The footballer on how he got back to playing and finding a purpose in life after the 2016 disaster, which killed 71 of the 77 people on board “I had to learn to do everything all over again,” Alan Ruschel says. “I had to relearn how to walk, how to run, how to fall and how to get",
       "teams": [
-        "England"
+        "Brazil",
+        "Colombia"
       ],
-      "is_injury_related": true
+      "is_injury_related": false
     },
     {
       "id": "6b9f5024a3b3",
@@ -389,44 +301,6 @@
       "teams": [
         "Portugal",
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "7ed30d94b0ee",
-      "title": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
-      "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
-      "source": "The Guardian",
-      "published_at": "2026-12-02T04:13:06+00:00",
-      "summary": "A fantastic Jamaica performance saw the Reggae Girlz get their first-ever goal and win against the US A well-organized, composed Jamaica side scored their first-ever goal against the United States and the Americans’ late push for an equalizer never bore fruit as Emma Hayes’s side",
-      "teams": [
-        "USA"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "a5168b5a3562",
-      "title": "Manager ins and outs - 2026-27",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-01T18:16:46+00:00",
-      "summary": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
-      "teams": [
-        "Scotland",
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "60ca6718e016",
-      "title": "‘It gives motivation to other girls’: Malawi ready to scorch a trail at the 2027 World Cup",
-      "url": "https://www.theguardian.com/football/2026/dec/01/malawi-ready-to-scorch-a-trail-at-2027-womens-world-cup",
-      "source": "The Guardian",
-      "published_at": "2026-12-01T11:27:38+00:00",
-      "summary": "Last year the Scorchers needed a playoff to make their first Wafcon. Next year they’ll be on the global stage in Brazil There is anticipation in the air. Malawi are only seven months away from playing at the Women’s World Cup and on 11 December they will learn who they will face ",
-      "teams": [
-        "Brazil",
-        "Morocco"
       ],
       "is_injury_related": false
     },
