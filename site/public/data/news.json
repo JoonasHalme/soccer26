@@ -1,10 +1,99 @@
 {
-  "generated_at": "2026-12-11T20:45:22.654570+00:00",
+  "generated_at": "2026-12-12T11:00:10.451425+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "493f8cf94820",
+      "title": "Who are Republic of Ireland's World Cup opponents?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj1dvylllygxo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-12T10:18:49+00:00",
+      "summary": "BBC Sport NI looks at Republic of Ireland's World Cup Group H opponents USA, Sweden and Philippines.",
+      "teams": [
+        "USA",
+        "Sweden"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "f879ebd54a3c",
+      "title": "Celtic keep eye on striker Chiakha - gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnv81v858o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-12T09:19:38+00:00",
+      "summary": "Celtic linked with January moves for forwards in Norway and Israel...",
+      "teams": [
+        "Norway"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "ebf60251c4d1",
+      "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-12T08:31:45+00:00",
+      "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
+      "teams": [
+        "Spain"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "4047aa940278",
+      "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+      "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+      "source": "The Guardian",
+      "published_at": "2026-12-12T06:00:33+00:00",
+      "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called",
+      "teams": [
+        "Saudi Arabia"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "5f80175d2f28",
+      "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+      "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
+      "source": "The Guardian",
+      "published_at": "2026-12-11T22:42:40+00:00",
+      "summary": "How each team qualified, who will be favourites to progress to the knockout stage and which games to look out for Brazil begin their World Cup campaign at the Maracanã against 2023 co-hosts New Zealand and the draw has been kind to the host nation. North Korea present a bit of an",
+      "teams": [
+        "South Korea",
+        "Brazil",
+        "Australia",
+        "New Zealand",
+        "Austria"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "ca15bd40511d",
+      "title": "BBC Women's Football Weekly",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r",
+      "source": "BBC Sport",
+      "published_at": "2026-12-11T22:08:00+00:00",
+      "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
+      "teams": [
+        "Brazil"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "f48bb0632e64",
+      "title": "Former France and Spurs keeper Lloris retires at 39",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po",
+      "source": "BBC Sport",
+      "published_at": "2026-12-11T22:03:32+00:00",
+      "summary": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.",
+      "teams": [
+        "France"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "df2ef94e7b47",
       "title": "Malta fail in request to switch Scotland date",
@@ -14,36 +103,6 @@
       "summary": "Malta fail with their request to have their Euro 2028 qualifier at home to Scotland switched away from Good Friday.",
       "teams": [
         "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "dbd7420c2270",
-      "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
-      "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
-      "source": "The Guardian",
-      "published_at": "2026-12-11T18:38:19+00:00",
-      "summary": "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings with Manchester City officials during his eight years as mayor of the region, newly released documents reveal. Two of the engagements ",
-      "teams": [
-        "Japan"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "9be0391b1c9f",
-      "title": "England drawn with Denmark in Women’s World Cup group stage while Ireland face USA challenge",
-      "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-england-denmark-ireland-usa-spain",
-      "source": "The Guardian",
-      "published_at": "2026-12-11T18:07:53+00:00",
-      "summary": "Lionesses also meet Colombia and Morocco in Brazil Champions Spain face Argentina and newcomers Malawi England were handed a tough World Cup group as they seek to win the tournament for the first time next year, being paired with Denmark, Colombia and Morocco in Group B. Sarina W",
-      "teams": [
-        "Brazil",
-        "Morocco",
-        "USA",
-        "Spain",
-        "Argentina",
-        "Colombia",
-        "England"
       ],
       "is_injury_related": false
     },
@@ -61,7 +120,7 @@
     },
     {
       "id": "9997c80c45e8",
-      "title": "England drawn with Colombia for 2027 Women's World Cup",
+      "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo",
       "source": "BBC Sport",
       "published_at": "2026-12-11T17:44:45+00:00",
@@ -122,6 +181,18 @@
       "is_injury_related": false
     },
     {
+      "id": "c432b39b1a3c",
+      "title": "Fifa hopefuls should ‘reassess’ human rights risk of Saudi World Cup, warns trade union",
+      "url": "https://www.theguardian.com/football/2026/dec/11/fifa-hopefuls-should-reassess-human-rights-risk-of-saudi-world-cup-says-trade-union",
+      "source": "The Guardian",
+      "published_at": "2026-12-11T12:00:04+00:00",
+      "summary": "World Cup is ‘immediate test for upcoming presidency’ Open letter calls on fund to provide remedy to workers Fifa presidential candidates should commit to reassessing the human rights risks of hosting the 2034 World Cup in Saudi Arabia, according to a key trade union that is work",
+      "teams": [
+        "Saudi Arabia"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "b7cdad1dca5b",
       "title": "The Championship title race is extremely tight. Who will be promoted to the Premier League?",
       "url": "https://www.theguardian.com/football/2026/dec/11/championship-title-race-premier-league-wolves-middlesbrough-west-brom-stoke-promoted",
@@ -141,20 +212,6 @@
       "published_at": "2026-12-11T10:06:21+00:00",
       "summary": "Blackburn forward Andri Gudjohnsen, one of the Championship's finest finishers this term, speaks to BBC Sport about his impressive form and father Eidur's path in English football.",
       "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "35d7873674cf",
-      "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-11T09:31:57+00:00",
-      "summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
-      "teams": [
-        "Brazil",
-        "Spain",
         "England"
       ],
       "is_injury_related": false
@@ -361,6 +418,18 @@
       "is_injury_related": false
     },
     {
+      "id": "6269dbf02397",
+      "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
+      "url": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+      "source": "The Guardian",
+      "published_at": "2026-12-07T13:00:24+00:00",
+      "summary": "This year’s voting panel includes the Chelsea head coach, Sonia Bompastor, as well as former players such as Ellen White and Aïssatou Tounkara among many others It is time for our ninth edition of the best female footballers in the world and our biggest ever panel of judges have ",
+      "teams": [
+        "Japan"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "dedf642de316",
       "title": "All done deals from September-December 2026",
       "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo",
@@ -382,18 +451,6 @@
       "teams": [
         "Brazil",
         "Colombia"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "d2eb623413ff",
-      "title": "How a football team rebuilt after 19 players died in plane crash",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo",
-      "source": "BBC Sport",
-      "published_at": "2026-11-28T06:30:34+00:00",
-      "summary": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.",
-      "teams": [
-        "Brazil"
       ],
       "is_injury_related": false
     }
