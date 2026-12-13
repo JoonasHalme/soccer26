@@ -1,20 +1,55 @@
 {
-  "generated_at": "2026-12-13T02:48:10.127509+00:00",
+  "generated_at": "2026-12-13T17:28:08.094331+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
     {
-      "id": "1fe3bc5d8d60",
-      "title": "Jack Harrison leads New England Revolution’s return to MLS Cup with 2-0 win over Charlotte",
-      "url": "https://www.theguardian.com/football/2026/dec/12/mls-playoffs-new-england-revolution-charlotte-fc-vancouver-whitecaps-st-louis",
+      "id": "bac4266d6b3c",
+      "title": "Naderi seals Rangers’ win over Hibs in Scottish League Cup final to end trophy drought",
+      "url": "https://www.theguardian.com/football/2026/dec/13/hibernian-rangers-scottish-league-cup-final-match-report",
       "source": "The Guardian",
-      "published_at": "2026-12-13T02:13:59+00:00",
-      "summary": "Former Leeds and Everton man assists twice in win Charlotte had a possible goal denied by VAR Revs will face Vancouver v St Louis winner New England Revolution edged closer to their dream of a first Major League Soccer championship on Saturday after defeating Charlotte FC to reac",
+      "published_at": "2026-12-13T16:56:15+00:00",
+      "summary": "Rangers beat Hibernian 3-1 in the Scottish League Cup final to win their first trophy in three years. Second-half goals from Kim Min-su and Ryan Naderi at Hampden Park earned Derek McInnes his first trophy as Rangers manager. Djeidi Gassama had given Rangers the lead before Callu",
       "teams": [
-        "USA",
-        "England"
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "86ea6ece2f71",
+      "title": "The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
+      "url": "https://www.theguardian.com/football/blog/2026/dec/14/the-a-league-struggles-as-suburban-clubs-thrive-can-australian-football-afford-to-ignore-its-own-potential",
+      "source": "The Guardian",
+      "published_at": "2026-12-13T14:00:08+00:00",
+      "summary": "Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI Park as Preston beat South Melbourne in the Australian Championship final. A few months ear",
+      "teams": [
+        "Australia"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "601cbd74ede5",
+      "title": "Have Hayes' once-intimidating USA lost their aura?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T08:42:42+00:00",
+      "summary": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "2068706892c4",
+      "title": "‘I used to see these managers on TV. Now I’m having beers with Lampard’: Sergej Jakirovic on his unlikely rise",
+      "url": "https://www.theguardian.com/football/2026/dec/13/sergej-jakirovic-rise-hull-city",
+      "source": "The Guardian",
+      "published_at": "2026-12-13T08:00:03+00:00",
+      "summary": "Former Bosnia and Herzegovina international on how he led Hull’s remarkable revival from Championship strugglers to Premier League success story Nestled among the baubles, lights and typical Christmas decorations, a familiar face has been planted halfway up the tree in the recept",
+      "teams": [
+        "Bosnia & Herzegovina"
       ],
       "is_injury_related": true
     },
@@ -51,18 +86,6 @@
       "summary": "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
       "teams": [
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "e2387dd630e7",
-      "title": "What would a trophy mean for McInnes' Rangers?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy02rdk5n0o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-12T19:04:12+00:00",
-      "summary": "What would a trophy mean for Derek McInnes' Rangers, as they prepare to take on Hibernian in the Scottish League Cup final?",
-      "teams": [
-        "Scotland"
       ],
       "is_injury_related": false
     },
@@ -132,30 +155,6 @@
       "is_injury_related": false
     },
     {
-      "id": "f48bb0632e64",
-      "title": "Former France and Spurs keeper Lloris retires at 39",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po",
-      "source": "BBC Sport",
-      "published_at": "2026-12-11T22:03:32+00:00",
-      "summary": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.",
-      "teams": [
-        "France"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "df2ef94e7b47",
-      "title": "Malta fail in request to switch Scotland date",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvze72kx04y1o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-11T19:27:27+00:00",
-      "summary": "Malta fail with their request to have their Euro 2028 qualifier at home to Scotland switched away from Good Friday.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "9997c80c45e8",
       "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo",
@@ -166,42 +165,6 @@
         "Morocco",
         "Colombia",
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "eb5d42004122",
-      "title": "Fifa abandons plans to introduce Folarin Balogun amendment on red cards",
-      "url": "https://www.theguardian.com/football/2026/dec/11/fifa-abandons-plans-to-introduce-folarin-balogun-amendment-on-red-cards",
-      "source": "The Guardian",
-      "published_at": "2026-12-11T16:39:52+00:00",
-      "summary": "Legal committee fails to agree on rule change Belgian FA had lobbied for loophole to be removed Fifa has abandoned plans to introduce the so-called Folarin Balogun amendment to its statutes at next week’s council meeting in Doha after its legal committee failed to agree on the ru",
-      "teams": [
-        "Belgium"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "2621e7629d45",
-      "title": "Hibs can 'write history' in final, says Reedijk",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-11T14:58:46+00:00",
-      "summary": "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "c432b39b1a3c",
-      "title": "Fifa hopefuls should ‘reassess’ human rights risk of Saudi World Cup, warns trade union",
-      "url": "https://www.theguardian.com/football/2026/dec/11/fifa-hopefuls-should-reassess-human-rights-risk-of-saudi-world-cup-says-trade-union",
-      "source": "The Guardian",
-      "published_at": "2026-12-11T12:00:04+00:00",
-      "summary": "World Cup is ‘immediate test for upcoming presidency’ Open letter calls on fund to provide remedy to workers Fifa presidential candidates should commit to reassessing the human rights risks of hosting the 2034 World Cup in Saudi Arabia, according to a key trade union that is work",
-      "teams": [
-        "Saudi Arabia"
       ],
       "is_injury_related": false
     },
@@ -376,6 +339,18 @@
       "summary": "This year’s voting panel includes the Chelsea head coach, Sonia Bompastor, as well as former players such as Ellen White and Aïssatou Tounkara among many others It is time for our ninth edition of the best female footballers in the world and our biggest ever panel of judges have ",
       "teams": [
         "Japan"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "aee019220864",
+      "title": "What does missing World Cup mean for women's football in Scotland?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-06T11:31:32+00:00",
+      "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
+      "teams": [
+        "Scotland"
       ],
       "is_injury_related": false
     },
