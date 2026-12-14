@@ -1,17 +1,137 @@
 {
-  "generated_at": "2026-12-13T17:28:08.094331+00:00",
+  "generated_at": "2026-12-14T07:44:51.417816+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
     {
+      "id": "b3ea70bdc71c",
+      "title": "Sullivan and Hall show the kids are alright as USMNT thrash Jamaica to round out 2026",
+      "url": "https://www.theguardian.com/football/2026/dec/13/usa-jamaica-friendly-cavan-sullivan-julian-hall",
+      "source": "The Guardian",
+      "published_at": "2026-12-14T00:16:03+00:00",
+      "summary": "USA beat Jamaica 4-0 in Fort Lauderdale USMNT teenagers score three goals between them Steve Cherundolo wins first match in charge of US The US men put a bow on 2026 by doing what the women’s national team couldn’t with far greater stakes at play: notch a win over Jamaica. Interi",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "79a014400e58",
+      "title": "Bayern finally beaten in Bundesliga after shock loss at Hoffenheim",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqj9mx3vlld9o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T23:12:07+00:00",
+      "summary": "Bayern Munich drop to fourth in German Bundesliga as they lose in the league for the first time this season, beaten 3-1 at Hoffenheim.",
+      "teams": [
+        "Germany"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "f6ea9ea05ae0",
+      "title": "Premiership progress the priority after cup glory eludes Hibs",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm75207vw9e5o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T21:58:25+00:00",
+      "summary": "After Sunday's 3-1 defeat by Rangers in the Premier Sports Cup final, Hibernian must shake off their disappointment quickly if they are to avoid a Scottish Premiership relegation battle.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "317e61bd9ec2",
+      "title": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
+      "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
+      "source": "The Guardian",
+      "published_at": "2026-12-13T21:06:06+00:00",
+      "summary": "Mauricio Pochettino insisted there had been good signs, including on the training pitch. The improvement from his Manchester United players had been “massive”. The idea was that it would come together in this relegation six-pointer at Crystal Palace, who also needed something as ",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "e5d5ba345e7d",
+      "title": "Kane wins inaugural Men's Footballer of the Year award",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crvg2yeplx2wo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T20:21:25+00:00",
+      "summary": "After an incredible year for England and Bayern Munich, Harry Kane wins the inaugural Men's Footballer of the Year at 2026 BBC Sports Personality of the Year awards.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "6cdd111eb1a5",
+      "title": "Kane is crowned BBC's Sports Personality of the Year",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T20:11:30+00:00",
+      "summary": "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "180039c4b9f7",
+      "title": "Kane wins BBC Sports Personality of the Year 2026",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T19:42:44+00:00",
+      "summary": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "739771dd1006",
+      "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T19:35:00+00:00",
+      "summary": "It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "b260aca5f840",
+      "title": "Harry Kane named BBC Sports Personality of the Year 2026",
+      "url": "https://www.theguardian.com/sport/2026/dec/13/harry-kane-named-bbc-sports-personality-of-the-year-2026-spoty",
+      "source": "The Guardian",
+      "published_at": "2026-12-13T19:33:39+00:00",
+      "summary": "England captain wins BBC award for first time Sprinter Amy Hunt finishes as runner-up Harry Kane capped a remarkable 12 months by becoming the first male footballer to be named BBC Sports Personality of the Year since 2009 – and then was given a hug by three of his four children ",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "6aebd57a7044",
+      "title": "'No complaints that Rangers are worthy winners'",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pt23nf",
+      "source": "BBC Sport",
+      "published_at": "2026-12-13T18:30:00+00:00",
+      "summary": "Sportsound has all the reaction after Rangers win the Scottish League Cup final.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "bac4266d6b3c",
-      "title": "Naderi seals Rangers’ win over Hibs in Scottish League Cup final to end trophy drought",
+      "title": "Rangers beat 10-man Hibs in Scottish League Cup final to end three-year trophy drought",
       "url": "https://www.theguardian.com/football/2026/dec/13/hibernian-rangers-scottish-league-cup-final-match-report",
       "source": "The Guardian",
-      "published_at": "2026-12-13T16:56:15+00:00",
-      "summary": "Rangers beat Hibernian 3-1 in the Scottish League Cup final to win their first trophy in three years. Second-half goals from Kim Min-su and Ryan Naderi at Hampden Park earned Derek McInnes his first trophy as Rangers manager. Djeidi Gassama had given Rangers the lead before Callu",
+      "published_at": "2026-12-13T17:15:16+00:00",
+      "summary": "It was a final Rangers dare not lose. Save a first-half period where panic set in, presumably over the consequences of such an outcome, that never looked likely. Hibernian ended the day as they started it, at the foot of Scotland’s top flight, with the added pain of failing to se",
       "teams": [
         "Scotland"
       ],
@@ -54,30 +174,6 @@
       "is_injury_related": true
     },
     {
-      "id": "7a40255832cf",
-      "title": "Is Fernandez-Pardo the solution for Newcastle's striker problem?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr93042q48j8o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-12T23:47:35+00:00",
-      "summary": "Speaking on Match of the Day, former Premier League midfielder Thomas Hitzlsperger says Matias Fernandez-Pardo could be the answer to Newcastle's goal-scoring problems after the Belgium striker scored twice in their 3-0 win at Ipswich Town.",
-      "teams": [
-        "Belgium"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "59aead65bb74",
-      "title": "Is Lewis-Potter forcing his way into England contention?",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-12T23:41:18+00:00",
-      "summary": "Conor Coady looks at how impressive Keane Lewis-Potter was in Brentford's win at Fulham and asks if he is forcing his way in to the England set-up.",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "bec9adfa3c98",
       "title": "Lewis-Potter catches the eye in front of Tuchel",
       "url": "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo",
@@ -90,31 +186,6 @@
       "is_injury_related": false
     },
     {
-      "id": "755ba7ee7b88",
-      "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
-      "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
-      "source": "The Guardian",
-      "published_at": "2026-12-12T16:23:43+00:00",
-      "summary": "Lionessess squad will fly out to games from single venue Camp close to Rio de Janeiro identified as first preference England Women will follow the travel blueprint of Thomas Tuchel’s 2026 World Cup campaign by basing themselves at a single venue throughout the World Cup and flyin",
-      "teams": [
-        "Brazil",
-        "England"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "ebf60251c4d1",
-      "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-12T08:31:45+00:00",
-      "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
-      "teams": [
-        "Spain"
-      ],
-      "is_injury_related": true
-    },
-    {
       "id": "4047aa940278",
       "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
       "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
@@ -123,34 +194,6 @@
       "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called",
       "teams": [
         "Saudi Arabia"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "5f80175d2f28",
-      "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
-      "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
-      "source": "The Guardian",
-      "published_at": "2026-12-11T22:42:40+00:00",
-      "summary": "How each team qualified, who will be favourites to progress to the knockout stage and which games to look out for Brazil begin their World Cup campaign at the Maracanã against 2023 co-hosts New Zealand and the draw has been kind to the host nation. North Korea present a bit of an",
-      "teams": [
-        "South Korea",
-        "Brazil",
-        "Australia",
-        "New Zealand",
-        "Austria"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "ca15bd40511d",
-      "title": "BBC Women's Football Weekly",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r",
-      "source": "BBC Sport",
-      "published_at": "2026-12-11T22:08:00+00:00",
-      "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
-      "teams": [
-        "Brazil"
       ],
       "is_injury_related": false
     },
@@ -339,18 +382,6 @@
       "summary": "This year’s voting panel includes the Chelsea head coach, Sonia Bompastor, as well as former players such as Ellen White and Aïssatou Tounkara among many others It is time for our ninth edition of the best female footballers in the world and our biggest ever panel of judges have ",
       "teams": [
         "Japan"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "aee019220864",
-      "title": "What does missing World Cup mean for women's football in Scotland?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-06T11:31:32+00:00",
-      "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
-      "teams": [
-        "Scotland"
       ],
       "is_injury_related": false
     },
