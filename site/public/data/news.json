@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-17T02:18:23.624637+00:00",
+  "generated_at": "2026-12-17T09:39:31.945284+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "da2408092ec3",
+      "title": "Le Tissier dreaming of World Cup with England",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-17T08:14:46+00:00",
+      "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "d7603e6dd683",
       "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
@@ -110,18 +122,6 @@
       "summary": "Plus: which team has the most festive squad (names) and is Queen of the South the only football team mentioned in the Bible? Mail us with all of your questions and answers “We all know about the goal glut on Boxing Day 1963 , but what year were the festive fixtures more Scrooge-l",
       "teams": [
         "England"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "191f26a30fcd",
-      "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
-      "url": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
-      "source": "The Guardian",
-      "published_at": "2026-12-15T23:32:39+00:00",
-      "summary": "Fans throw stones and break windows as bus travels to stadium Spanish champions shrug off trouble to win 3-0 and advance Barcelona’s team bus was attacked before their Copa del Rey last 32 game away to Real Zaragoza on Tuesday, with rival fans smashing windows by pelting bottles ",
-      "teams": [
-        "Spain"
       ],
       "is_injury_related": true
     },
