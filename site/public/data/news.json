@@ -1,10 +1,119 @@
 {
-  "generated_at": "2026-12-17T09:39:31.945284+00:00",
+  "generated_at": "2026-12-17T16:29:23.404843+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "122fb9dadefa",
+      "title": "England's World Cup group stage TV picks revealed",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-17T13:00:10+00:00",
+      "summary": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
+      "teams": [
+        "Brazil",
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "2a6834f187d7",
+      "title": "Ten years of VAR in football: which decisions angered or delighted you?",
+      "url": "https://www.theguardian.com/football/2026/dec/17/ten-years-var-football-decisions-video-technology",
+      "source": "The Guardian",
+      "published_at": "2026-12-17T12:45:44+00:00",
+      "summary": "The video technology made its controversial debut in 2016. Which interventions from the last decade stand out? A lot of things changed in 2016. Donald Trump was elected, the people of the United Kingdom voted to leave the European Union, and football fans experienced VAR for the ",
+      "teams": [
+        "Japan"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "d4c9f2ee7863",
+      "title": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
+      "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts",
+      "source": "The Guardian",
+      "published_at": "2026-12-17T12:10:37+00:00",
+      "summary": "The England Under-23 forward opens up on the aftermath of her operation and the journey back to the pitch Stubborn. That is the word used by Lenna Gunning-Williams when asked what she learned about herself while recovering from brain surgery this year. Stubborn, but in the best w",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "8a6ddb7fab8c",
+      "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-17T12:03:43+00:00",
+      "summary": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "945737b72891",
+      "title": "Belgian FA considers legal action against Fifa over Balogun",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-17T11:05:43+00:00",
+      "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+      "teams": [
+        "Belgium"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "df494f04aacb",
+      "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
+      "source": "The Guardian",
+      "published_at": "2026-12-17T10:25:31+00:00",
+      "summary": "Pacy Frenchman open to initial loan move United blocked in bid to sign Jean-Philippe Mateta Manchester United are targeting Al-Nassr’s Mohamed Simakan as Mauricio Pochettino steps up attempts to strengthen his defence. However, United look set to be thwarted in their attempt to p",
+      "teams": [
+        "Saudi Arabia"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "f4a1bf37c6a8",
+      "title": "Earps saves five penalties in London City shootout win",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-17T10:06:15+00:00",
+      "summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "4e5d9082f6aa",
+      "title": "Man City put three past Austria Vienna but miss out on top four",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-17T10:02:11+00:00",
+      "summary": "Manchester City beat Austria Vienna 3-0 in their final fixture of the league phase, but results elsewhere mean they fail to reach the Champions League quarter-finals automatically, instead now facing a two-legged play-off to reach the last eight.",
+      "teams": [
+        "Austria"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "95625cd7c4a1",
+      "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-17T09:49:31+00:00",
+      "summary": "Goals from teenagers Nelly Las and Lola Brown help Chelsea beat Belgian champions OH Leuven 4-0 to secure their place in the quarter-finals of the Women's Champions League.",
+      "teams": [
+        "Belgium"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "da2408092ec3",
       "title": "Le Tissier dreaming of World Cup with England",
@@ -14,18 +123,6 @@
       "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
       "teams": [
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "d7603e6dd683",
-      "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
-      "url": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
-      "source": "The Guardian",
-      "published_at": "2026-12-16T22:02:35+00:00",
-      "summary": "Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for Bayern Munich and Chelsea ensured that City narrowly missed out on a top-four finish and automatic progressio",
-      "teams": [
-        "Austria"
       ],
       "is_injury_related": false
     },
@@ -90,28 +187,18 @@
       "is_injury_related": false
     },
     {
-      "id": "2e712c99e7bf",
-      "title": "Does being bottom of Premiership at Christmas mean you're doomed?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-16T16:40:52+00:00",
-      "summary": "Three quarters of the Scottish Premiership are in the fight for Europe and the one to avoid relegation. But how do they stand as Christmas looms?",
+      "id": "8baa346fd806",
+      "title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
+      "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
+      "source": "The Guardian",
+      "published_at": "2026-12-16T15:36:32+00:00",
+      "summary": "Fans will need extra subscription for Champions League Skydance could show elite tournament on Channel 5 TNT Sports will continue to broadcast the Premier League and Prem Rugby in the UK next season after the channel’s acquisition by the US giant Paramount Skydance , but fans fac",
       "teams": [
-        "Scotland"
+        "Australia",
+        "France",
+        "England"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "c5e5340b1fc0",
-      "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-16T16:05:17+00:00",
-      "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": true
     },
     {
       "id": "caf8cc9ade4b",
@@ -138,18 +225,6 @@
         "England"
       ],
       "is_injury_related": true
-    },
-    {
-      "id": "26067d308c64",
-      "title": "'A lot of confusion' - why isn't Earps starting for London City?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-15T07:16:16+00:00",
-      "summary": "Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
     },
     {
       "id": "1dba9da22ae1",
