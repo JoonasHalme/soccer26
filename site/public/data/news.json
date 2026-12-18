@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-17T21:09:45.021937+00:00",
+  "generated_at": "2026-12-18T01:27:32.864618+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "965e462f452a",
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-17T23:09:32+00:00",
+      "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "fdf7e8671a89",
       "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
@@ -137,7 +149,7 @@
       "url": "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors",
       "source": "The Guardian",
       "published_at": "2026-12-17T12:00:38+00:00",
-      "summary": "Battles all over the pitch at BC Place will go a long way toward determining who will take home the season’s biggest prize At last, after an unusually stop/start season, MLS wraps up its 2026 action with its main event. Vancouver is a fascinating site for MLS Cup, the fourth time",
+      "summary": "Battles all over the pitch at BC Place will go a long way toward determining who will take home the season’s biggest prize At last, after an unusually stop/start season, MLS wraps up its 2026 action with its main event. Vancouver is a fascinating site for MLS Cup; this is the fou",
       "teams": [
         "Canada",
         "England"
@@ -237,18 +249,6 @@
       "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
       "teams": [
         "Senegal"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "0d4b735989e0",
-      "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-16T17:52:08+00:00",
-      "summary": "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.",
-      "teams": [
-        "Scotland"
       ],
       "is_injury_related": false
     },
