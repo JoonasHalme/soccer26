@@ -1,19 +1,48 @@
 {
-  "generated_at": "2026-12-18T14:58:41.386290+00:00",
+  "generated_at": "2026-12-18T19:42:38.920280+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
     {
-      "id": "55f9060285ae",
-      "title": "Marseille to play Europa League home games in empty stadium; Endrick seeks Madrid exit; WCL draw: football – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
-      "source": "The Guardian",
-      "published_at": "2026-12-18T14:33:33+00:00",
-      "summary": "⚽ News and previews heading into the weekend’s action ⚽ Premier League: 10 things to look out for | Mail Barry The Manchester City head coach, Enzo Maresca , has been speaking about the January transfer window. In City’s case, that may be contingent on a few other factors … “More",
+      "id": "233989553d43",
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko",
+      "source": "BBC Sport",
+      "published_at": "2026-12-18T18:24:59+00:00",
+      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
       "teams": [
-        "Germany"
+        "USA"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "bc3ac6b0bb07",
+      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
+      "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring",
+      "source": "The Guardian",
+      "published_at": "2026-12-18T16:20:13+00:00",
+      "summary": "Spaniard has previously led Portugal, Belgium Deal awaiting approval of US Soccer board Mauricio Pochettino left job in November Roberto Martínez is expected to be named the next head coach of the US men’s national team, multiple sources confirmed to the Guardian on Friday. Martí",
+      "teams": [
+        "USA",
+        "Belgium",
+        "Spain",
+        "Portugal"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "66770f492e72",
+      "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
+      "url": "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights",
+      "source": "The Guardian",
+      "published_at": "2026-12-18T14:48:32+00:00",
+      "summary": "Mamdani among politicians to criticize TV rights deal Streamer says matches will air for free in parks, bars Netflix has no plans to sub-license World Cup games to a free-to-air broadcaster despite calls from US politicians to do so. Fifa announced on Thursday that Netflix has wo",
+      "teams": [
+        "USA",
+        "Spain",
+        "England"
       ],
       "is_injury_related": false
     },
@@ -55,18 +84,6 @@
       "is_injury_related": false
     },
     {
-      "id": "965e462f452a",
-      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-17T23:09:32+00:00",
-      "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
-      "teams": [
-        "USA"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "fdf7e8671a89",
       "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
       "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
@@ -80,18 +97,6 @@
         "Norway"
       ],
       "is_injury_related": true
-    },
-    {
-      "id": "7117016f151c",
-      "title": "Police called after masked man invades Bayern Munich’s training ground",
-      "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
-      "source": "The Guardian",
-      "published_at": "2026-12-17T18:33:56+00:00",
-      "summary": "He is barefoot and demands to speak to Joshua Kimmich He ‘had a firelighter in his hand’ according to reports Police, fire services and an ambulance were at Bayern Munich’s training ground on Thursday after a masked man climbed a floodlight and reportedly demanded to speak to Jos",
-      "teams": [
-        "Germany"
-      ],
-      "is_injury_related": false
     },
     {
       "id": "670b6d3855fd",
@@ -168,30 +173,6 @@
       "is_injury_related": true
     },
     {
-      "id": "945737b72891",
-      "title": "Belgian FA considers legal action against Fifa over Balogun",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-17T11:05:43+00:00",
-      "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
-      "teams": [
-        "Belgium"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "df494f04aacb",
-      "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
-      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
-      "source": "The Guardian",
-      "published_at": "2026-12-17T10:25:31+00:00",
-      "summary": "Pacy Frenchman open to initial loan move United blocked in bid to sign Jean-Philippe Mateta Manchester United are targeting Al-Nassr’s Mohamed Simakan as Mauricio Pochettino steps up attempts to strengthen his defence. However, United look like being thwarted in their attempt to ",
-      "teams": [
-        "Saudi Arabia"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "f4a1bf37c6a8",
       "title": "Earps saves five penalties in London City shootout win",
       "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o",
@@ -248,18 +229,6 @@
       "summary": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future On a stage in the outer reaches of Doha, Gianni&nbsp;Infantino handed over a gold‑finished trophy. If that rings a bell, the throwbacks largely ended there. This time the",
       "teams": [
         "Qatar"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "caf8cc9ade4b",
-      "title": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
-      "url": "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge",
-      "source": "The Guardian",
-      "published_at": "2026-12-16T08:00:32+00:00",
-      "summary": "Plus: which team has the most festive squad (names) and is Queen of the South the only football team mentioned in the Bible? Mail us with all of your questions and answers “We all know about the goal glut on Boxing Day 1963 , but what year were the festive fixtures more Scrooge-l",
-      "teams": [
-        "England"
       ],
       "is_injury_related": true
     },
@@ -333,18 +302,6 @@
       "summary": "Bayern Munich drop to fourth in German Bundesliga as they lose in the league for the first time this season, beaten 3-1 at Hoffenheim.",
       "teams": [
         "Germany"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "e5d5ba345e7d",
-      "title": "Kane wins inaugural Men's Footballer of the Year award",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crvg2yeplx2wo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-13T20:21:25+00:00",
-      "summary": "After an incredible year for England and Bayern Munich, Harry Kane wins the inaugural Men's Footballer of the Year at 2026 BBC Sports Personality of the Year awards.",
-      "teams": [
-        "England"
       ],
       "is_injury_related": false
     },
