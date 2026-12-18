@@ -1,10 +1,47 @@
 {
-  "generated_at": "2026-12-18T08:05:39.334462+00:00",
+  "generated_at": "2026-12-18T14:58:41.386290+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "55f9060285ae",
+      "title": "Marseille to play Europa League home games in empty stadium; Endrick seeks Madrid exit; WCL draw: football – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+      "source": "The Guardian",
+      "published_at": "2026-12-18T14:33:33+00:00",
+      "summary": "⚽ News and previews heading into the weekend’s action ⚽ Premier League: 10 things to look out for | Mail Barry The Manchester City head coach, Enzo Maresca , has been speaking about the January transfer window. In City’s case, that may be contingent on a few other factors … “More",
+      "teams": [
+        "Germany"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "01b00f3ea8a4",
+      "title": "Why the Scottish Premiership is Europe's most entertaining league",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-18T10:04:51+00:00",
+      "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "486f79615838",
+      "title": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
+      "url": "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
+      "source": "The Guardian",
+      "published_at": "2026-12-18T09:00:03+00:00",
+      "summary": "The revitalized winger has been at the heart of the New England Revolution’s inspired run to their first MLS Cup final since 2014 Upon signing with the New England Revolution this summer, Jack Harrison stated his hopes to add the team to the Boston area’s stable of title-winners.",
+      "teams": [
+        "USA",
+        "England"
+      ],
+      "is_injury_related": true
+    },
     {
       "id": "97949f39009a",
       "title": "Brazil striker Endrick wants to leave Real Madrid",
@@ -45,19 +82,6 @@
       "is_injury_related": true
     },
     {
-      "id": "5e01427fff24",
-      "title": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
-      "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
-      "source": "The Guardian",
-      "published_at": "2026-12-17T19:41:44+00:00",
-      "summary": "The New England Revolution goalkeeper is back at the club where he made his name, playing better than ever even with his international career in limbo New England Revolution goalkeeper Matt Turner sat alone in a cramped, subterranean office at BC Place in Vancouver, dutifully mee",
-      "teams": [
-        "USA",
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "7117016f151c",
       "title": "Police called after masked man invades Bayern Munich’s training ground",
       "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
@@ -68,19 +92,6 @@
         "Germany"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "fb30ec7b83e0",
-      "title": "Willie Johnston obituary",
-      "url": "https://www.theguardian.com/football/2026/dec/17/willie-johnston-obituary",
-      "source": "The Guardian",
-      "published_at": "2026-12-17T17:19:43+00:00",
-      "summary": "Fast and skilful Rangers and West Bromwich footballer sent home from the 1978 World Cup for failing a drugs test Willie Johnston had a fine career as a footballer with Rangers, West Bromwich Albion and Scotland, but will be remembered by many for failing a drugs test at the 1978 ",
-      "teams": [
-        "Scotland",
-        "Argentina"
-      ],
-      "is_injury_related": true
     },
     {
       "id": "670b6d3855fd",
@@ -142,18 +153,6 @@
         "England"
       ],
       "is_injury_related": true
-    },
-    {
-      "id": "8a6ddb7fab8c",
-      "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-17T12:03:43+00:00",
-      "summary": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
     },
     {
       "id": "19d997ace6e5",
@@ -265,6 +264,31 @@
       "is_injury_related": true
     },
     {
+      "id": "9b6c8d17bbe8",
+      "title": "The revamped Women’s Players’ Cup is about to enter the knockout stage – have the changes worked?",
+      "url": "https://www.theguardian.com/football/2026/dec/15/womens-players-cup-knockout-stage-have-the-changes-worked",
+      "source": "The Guardian",
+      "published_at": "2026-12-15T11:51:54+00:00",
+      "summary": "The last round of the league phase is being played on Wednesday after changes to the format with no teams playing in Europe involved and a Swiss-style table On Wednesday evening the inaugural league phase of the Subway Players’ Cup comes to an end with seven teams hoping to join ",
+      "teams": [
+        "Switzerland"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "76a2ff4de1ee",
+      "title": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+      "url": "https://www.theguardian.com/football/2026/dec/15/ange-postecoglou-al-nassr-saudi-pro-league",
+      "source": "The Guardian",
+      "published_at": "2026-12-15T07:01:41+00:00",
+      "summary": "Australian’s press conferences remain entertaining as he targets trophies with Cristiano Ronaldo and João Félix Ange Postecoglou’s press conferences with Al-Nassr have been entertaining as the Australian grapples with the intricacies of Saudi Arabian football. After giving lectur",
+      "teams": [
+        "Australia",
+        "Saudi Arabia"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "1dba9da22ae1",
       "title": "Getafe’s bad boys have lost their bite – and José Bordalás is losing patience",
       "url": "https://www.theguardian.com/football/2026/dec/14/jose-bordalas-getafe-crisis-relegation-la-liga",
@@ -289,16 +313,16 @@
       "is_injury_related": true
     },
     {
-      "id": "b3ea70bdc71c",
-      "title": "Sullivan and Hall show the kids are alright as USMNT thrash Jamaica to round out 2026",
-      "url": "https://www.theguardian.com/football/2026/dec/13/usa-jamaica-friendly-cavan-sullivan-julian-hall",
+      "id": "eea6a946f127",
+      "title": "Lazio survive Rome derby of rage to suggest they can do a Leicester",
+      "url": "https://www.theguardian.com/football/2026/dec/14/gattuso-lazio-rome-derby-rage-leicester-serie-a",
       "source": "The Guardian",
-      "published_at": "2026-12-14T00:16:03+00:00",
-      "summary": "USA beat Jamaica 4-0 in Fort Lauderdale USMNT teenagers score three goals between them Steve Cherundolo wins first match in charge of US The US men put a bow on 2026 by doing what the women’s national team couldn’t with far greater stakes at play: notch a win over Jamaica. Interi",
+      "published_at": "2026-12-14T12:31:06+00:00",
+      "summary": "There was beauty, ugliness and a ‘criminal act against football’ but victory went to the last undefeated side in Europe’s top five leagues A decade has passed since Leicester City’s run to a Premier League title, and still the memory refuses to fade . Any time an unexpected conte",
       "teams": [
-        "USA"
+        "Brazil"
       ],
-      "is_injury_related": true
+      "is_injury_related": false
     },
     {
       "id": "79a014400e58",
@@ -337,18 +361,6 @@
       "is_injury_related": false
     },
     {
-      "id": "86ea6ece2f71",
-      "title": "The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
-      "url": "https://www.theguardian.com/football/blog/2026/dec/14/the-a-league-struggles-as-suburban-clubs-thrive-can-australian-football-afford-to-ignore-its-own-potential",
-      "source": "The Guardian",
-      "published_at": "2026-12-13T14:00:08+00:00",
-      "summary": "Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI Park as Preston beat South Melbourne in the Australian Championship final. A few months ear",
-      "teams": [
-        "Australia"
-      ],
-      "is_injury_related": true
-    },
-    {
       "id": "4047aa940278",
       "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
       "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
@@ -383,19 +395,6 @@
         "England"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "0e9126f58ecd",
-      "title": "‘I couldn’t even lift the kettle’: Zara Musker’s journey from injury to European champion",
-      "url": "https://www.theguardian.com/football/2026/dec/10/zara-musker-womens-deaf-futsal-captain-european-champion-injury",
-      "source": "The Guardian",
-      "published_at": "2026-12-10T11:50:26+00:00",
-      "summary": "England’s deaf futsal captain on lifting the trophy in Croatia, fighting for funding and challenging perceptions Becoming European champion again made one of the toughest years of Zara Musker’s life worth the pain. The England women’s deaf futsal captain knows victory not only vi",
-      "teams": [
-        "England",
-        "Croatia"
-      ],
-      "is_injury_related": true
     },
     {
       "id": "8e4deae1cce8",
