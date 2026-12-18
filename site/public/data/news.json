@@ -1,19 +1,120 @@
 {
-  "generated_at": "2026-12-18T19:42:38.920280+00:00",
+  "generated_at": "2026-12-18T23:37:44.179454+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian"
+    "The Guardian",
+    "ESPN"
   ],
   "items": [
+    {
+      "id": "e498d6e88daa",
+      "title": "MLS Cup predictions: Will Vancouver's revenge tour extend Revs' winless run?",
+      "url": "https://www.espn.com/soccer/story/_/id/50789828/mls-cup-predictions-vancouver-new-england",
+      "source": "ESPN",
+      "published_at": "2026-12-18T22:25:21+00:00",
+      "summary": "Vancouver is on a mission after losing last year's MLS Cup, but New England has lost five straight finals. Who will win? We make our predictions.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "1ebbe192aa3c",
+      "title": "Teen star Kaylane joins Kansas City Current in deal worth $1 million",
+      "url": "https://www.espn.com/soccer/story/_/id/50820796/kansas-city-current-kaylane-flamengo-brazil-nwsl",
+      "source": "ESPN",
+      "published_at": "2026-12-18T22:24:30+00:00",
+      "summary": "The Kansas City Current have signed 18-year-old Brazilian midfielder Kaylane following a $1 million transfer from Flamengo in a record piece of business for both clubs.",
+      "teams": [
+        "Brazil"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "d9fdf6fd1398",
+      "title": "Sources: Martínez nears deal to replace Pochettino as USMNT coach",
+      "url": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
+      "source": "ESPN",
+      "published_at": "2026-12-18T22:24:29+00:00",
+      "summary": "The U.S. Soccer Federation is in the final stages of striking a deal with former Belgium and Portugal manager Roberto Martínez to become the next USMNT coach.",
+      "teams": [
+        "USA",
+        "Belgium",
+        "Portugal"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "fbe9065b0f77",
+      "title": "After seeing NFL in Spain, LaLiga wants beer ban lifted at venues",
+      "url": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga",
+      "source": "ESPN",
+      "published_at": "2026-12-18T22:24:29+00:00",
+      "summary": "LaLiga president Javier Tebas wants beer to be put on the menu at Spanish football grounds.",
+      "teams": [
+        "Spain"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "175f17651ecd",
+      "title": "The USMNT wanted another big-name coach. Is Roberto Martinez the right pick?",
+      "url": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons",
+      "source": "ESPN",
+      "published_at": "2026-12-18T22:00:06+00:00",
+      "summary": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "f1ab66b168ea",
+      "title": "How should USMNT fans feel about Martinez as next coach? Will he succeed?",
+      "url": "https://www.espn.com/soccer/story/_/id/50819933/roberto-martinez-coach-united-states-soccer",
+      "source": "ESPN",
+      "published_at": "2026-12-18T22:00:06+00:00",
+      "summary": "ESPN's experts share their reactions to the expected hiring of Martinez as the USMNT's next coach.",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "e3624813e5bf",
+      "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-18T21:17:26+00:00",
+      "summary": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
+      "teams": [
+        "Norway"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "233989553d43",
       "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko",
       "source": "BBC Sport",
-      "published_at": "2026-12-18T18:24:59+00:00",
+      "published_at": "2026-12-18T20:14:31+00:00",
       "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
       "teams": [
         "USA"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "f53a32797357",
+      "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+      "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
+      "source": "The Guardian",
+      "published_at": "2026-12-18T19:45:27+00:00",
+      "summary": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. Everybody seems to like him. He comes across as a guy who would be good to his family. Chances ",
+      "teams": [
+        "USA",
+        "Belgium",
+        "Portugal"
       ],
       "is_injury_related": false
     },
@@ -31,6 +132,30 @@
         "Portugal"
       ],
       "is_injury_related": true
+    },
+    {
+      "id": "a5a86b20894a",
+      "title": "Transfer rumors, news: Arsenal eye five-man winger shortlist after Nusa blow",
+      "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+      "source": "ESPN",
+      "published_at": "2026-12-18T15:14:45+00:00",
+      "summary": "Tottenham Hotspur are considering a deal for Dusan Vlahovic, who now plies his trade in Turkiye. Transfer Talk has the latest.",
+      "teams": [
+        "Turkey"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "e5a3228c5253",
+      "title": "Top 50 USMNT players, ranked by club performance: Which Americans end 2026 in form?",
+      "url": "https://www.espn.com/soccer/story/_/id/50805080/ranked-top-50-usmnt-players-club-form-2026-performance-index",
+      "source": "ESPN",
+      "published_at": "2026-12-18T15:14:08+00:00",
+      "summary": "Who are the 50 best USMNT players as 2026 comes to a close? The No. 1 in our ranking may surprise you!",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": false
     },
     {
       "id": "66770f492e72",
@@ -59,6 +184,18 @@
       "is_injury_related": false
     },
     {
+      "id": "dcea96c67461",
+      "title": "After heartbreak and summer exodus, can Hearts go again for a Scottish title?",
+      "url": "https://www.espn.com/soccer/story/_/id/50800972/hearts-scottish-title-heartbreak-celtic-rangers",
+      "source": "ESPN",
+      "published_at": "2026-12-18T09:43:25+00:00",
+      "summary": "Last season, Hearts came within minutes of a first Scottish league title in over 60 years, only to lose it to Celtic. Then, over the summer, half their team -- and their manager -- were hired elsewhere. Can they find the spirit to go again?",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "486f79615838",
       "title": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
       "url": "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
@@ -80,6 +217,18 @@
       "summary": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
       "teams": [
         "Brazil"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "965e462f452a",
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-17T23:09:32+00:00",
+      "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+      "teams": [
+        "USA"
       ],
       "is_injury_related": false
     },
@@ -221,18 +370,6 @@
       "is_injury_related": false
     },
     {
-      "id": "182884e33d60",
-      "title": "Intercontinental Cup masks real game played by football’s powerbrokers in Doha",
-      "url": "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns",
-      "source": "The Guardian",
-      "published_at": "2026-12-16T20:00:11+00:00",
-      "summary": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future On a stage in the outer reaches of Doha, Gianni&nbsp;Infantino handed over a gold‑finished trophy. If that rings a bell, the throwbacks largely ended there. This time the",
-      "teams": [
-        "Qatar"
-      ],
-      "is_injury_related": true
-    },
-    {
       "id": "9b6c8d17bbe8",
       "title": "The revamped Women’s Players’ Cup is about to enter the knockout stage – have the changes worked?",
       "url": "https://www.theguardian.com/football/2026/dec/15/womens-players-cup-knockout-stage-have-the-changes-worked",
@@ -290,18 +427,6 @@
       "summary": "There was beauty, ugliness and a ‘criminal act against football’ but victory went to the last undefeated side in Europe’s top five leagues A decade has passed since Leicester City’s run to a Premier League title, and still the memory refuses to fade . Any time an unexpected conte",
       "teams": [
         "Brazil"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "79a014400e58",
-      "title": "Bayern finally beaten in Bundesliga after shock loss at Hoffenheim",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqj9mx3vlld9o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-13T23:12:07+00:00",
-      "summary": "Bayern Munich drop to fourth in German Bundesliga as they lose in the league for the first time this season, beaten 3-1 at Hoffenheim.",
-      "teams": [
-        "Germany"
       ],
       "is_injury_related": false
     },
