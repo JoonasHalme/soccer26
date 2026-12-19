@@ -1,33 +1,57 @@
 {
-  "generated_at": "2026-12-19T19:46:42.356146+00:00",
+  "generated_at": "2026-12-19T22:58:17.795492+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
     {
-      "id": "e6c911142c1c",
-      "title": "Watch Sportscene highlights",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m00361v1",
+      "id": "59525a08732b",
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo",
       "source": "BBC Sport",
-      "published_at": "2026-12-19T20:14:54+00:00",
-      "summary": "Extended highlights from the afternoon's fixtures in the Scottish Premiership.",
+      "published_at": "2026-12-19T22:30:48+00:00",
+      "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
       "teams": [
-        "Scotland"
+        "Spain"
       ],
       "is_injury_related": false
     },
     {
-      "id": "24c2dc897e78",
-      "title": "European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund",
-      "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+      "id": "42e200c5949a",
+      "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+      "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
       "source": "The Guardian",
-      "published_at": "2026-12-19T16:57:03+00:00",
-      "summary": "Borussia Dortmund can reclaim two-point lead later at Leipzig Barcelona seeking to go 11pts clear at Real Sociedad Afonso Moreira scored twice to help lift Bayer Leverkusen to the top of the Bundesliga by beating Eintracht Frankfurt 4-1. Borussia Dortmund can reclaim their two-po",
+      "published_at": "2026-12-19T21:28:20+00:00",
+      "summary": "Rotherham turn to McClaren after sacking Alex Bruce 65-year-old manager is club’s head of football Steve McClaren, the former England manager, is returning to the dugout on an interim basis, tasked with helping steer League Two’s bottom club, Rotherham, to safety. McClaren, Rothe",
       "teams": [
-        "Germany"
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "4c5afdadc063",
+      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+      "source": "The Guardian",
+      "published_at": "2026-12-19T19:46:49+00:00",
+      "summary": "Tottenham wanted Cody Gakpo in the summer but the Netherlands international did not want them. It was the same story at Anfield, where Gakpo spurned Spurs’ advances once again. Liverpool continue to reap the benefits of the 27-year-old staying put, having had opportunities to joi",
+      "teams": [
+        "Netherlands"
       ],
       "is_injury_related": false
+    },
+    {
+      "id": "48f8a40a52d6",
+      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
+      "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
+      "source": "The Guardian",
+      "published_at": "2026-12-19T17:57:40+00:00",
+      "summary": "Bournemouth’s wild fluctuations continue. Bookending an 11-game winning run, two winless sequences, the latest stretching to six matches. Dogged Coventry dug out their late leveller of António Silva’s header via Tatsuhiro Sakamoto, an unlikely candidate to nod in a corner even if",
+      "teams": [
+        "Japan"
+      ],
+      "is_injury_related": true
     },
     {
       "id": "d1a2dc02f23a",
