@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:58:17.795492+00:00",
+  "generated_at": "2026-12-20T01:51:03.605199+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
@@ -18,6 +18,18 @@
       "is_injury_related": false
     },
     {
+      "id": "538fd096a04b",
+      "title": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
+      "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
+      "source": "The Guardian",
+      "published_at": "2026-12-19T22:30:48+00:00",
+      "summary": "Sunday against Manchester United will be exactly seven years since he arrived, but the Basque still has plenty left in the tank Over the past couple of years, Mikel Arteta has developed an early-morning habit to help provide some clarity before his day begins. “Today I woke up at",
+      "teams": [
+        "Spain"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "42e200c5949a",
       "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
       "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
@@ -28,18 +40,6 @@
         "England"
       ],
       "is_injury_related": true
-    },
-    {
-      "id": "4c5afdadc063",
-      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
-      "source": "The Guardian",
-      "published_at": "2026-12-19T19:46:49+00:00",
-      "summary": "Tottenham wanted Cody Gakpo in the summer but the Netherlands international did not want them. It was the same story at Anfield, where Gakpo spurned Spurs’ advances once again. Liverpool continue to reap the benefits of the 27-year-old staying put, having had opportunities to joi",
-      "teams": [
-        "Netherlands"
-      ],
-      "is_injury_related": false
     },
     {
       "id": "48f8a40a52d6",
@@ -117,21 +117,6 @@
       "is_injury_related": false
     },
     {
-      "id": "bc3ac6b0bb07",
-      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
-      "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring",
-      "source": "The Guardian",
-      "published_at": "2026-12-18T16:20:13+00:00",
-      "summary": "Spaniard has previously led Portugal, Belgium Deal awaiting approval of US Soccer board Mauricio Pochettino left job in November Roberto Martínez is expected to be named the next head coach of the US men’s national team, multiple sources confirmed to the Guardian on Friday. Martí",
-      "teams": [
-        "USA",
-        "Belgium",
-        "Spain",
-        "Portugal"
-      ],
-      "is_injury_related": true
-    },
-    {
       "id": "66770f492e72",
       "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
       "url": "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights",
@@ -203,30 +188,6 @@
       "summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
       "teams": [
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "4e5d9082f6aa",
-      "title": "Man City put three past Austria Vienna but miss out on top four",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-17T10:02:11+00:00",
-      "summary": "Manchester City beat Austria Vienna 3-0 in their final fixture of the league phase, but results elsewhere mean they fail to reach the Champions League quarter-finals automatically, instead now facing a two-legged play-off to reach the last eight.",
-      "teams": [
-        "Austria"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "95625cd7c4a1",
-      "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-17T09:49:31+00:00",
-      "summary": "Goals from teenagers Nelly Las and Lola Brown help Chelsea beat Belgian champions OH Leuven 4-0 to secure their place in the quarter-finals of the Women's Champions League.",
-      "teams": [
-        "Belgium"
       ],
       "is_injury_related": false
     },
