@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-12-20T14:25:20.261209+00:00",
+  "generated_at": "2026-12-20T19:16:08.951910+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "be03578adaff",
+      "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-20T18:43:07+00:00",
+      "summary": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "b63c20cf5d0c",
+      "title": "Everton’s Hikaru Kitagawa taken to hospital for tests on neck injury in WSL",
+      "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
+      "source": "The Guardian",
+      "published_at": "2026-12-20T17:21:13+00:00",
+      "summary": "Match against Manchester City paused for 10 minutes Manchester United’s unbeaten run ends against Spurs Hikaru Kitagawa was taken to hospital for further tests on a neck injury sustained during the second half of Everton’s 5-1 defeat at Manchester City in the Women’s Super League",
+      "teams": [
+        "Japan"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "5e70f5ec2cc0",
+      "title": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
+      "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report",
+      "source": "The Guardian",
+      "published_at": "2026-12-20T16:37:22+00:00",
+      "summary": "Albeit nobody was willing to admit it, this was the result that ends Hearts’ hopes of ending a four-decade wait for a non‑Old Firm side to be crowned champions of Scotland. For this season, at least. Derek McInnes is presiding over a relentless, powerful Rangers side who are now ",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "7898029fb7fa",
       "title": "Cleverley leaves Plymouth to take over at Rosenborg",
@@ -24,18 +60,6 @@
       "source": "The Guardian",
       "published_at": "2026-12-20T08:00:03+00:00",
       "summary": "Alexandre Pato, Guillermo Ochoa and Leonardo were part of our 237-strong panel to decide this year’s best players As another year of football draws to a close we asked a large group of influential people to vote for their best male footballers of 2026. It has been another momento",
-      "teams": [
-        "Spain"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "59525a08732b",
-      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-19T22:30:48+00:00",
-      "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
       "teams": [
         "Spain"
       ],
@@ -102,18 +126,6 @@
       "is_injury_related": true
     },
     {
-      "id": "b1761c03aa14",
-      "title": "Do Celtic face goalkeeping conundrum for critical spell?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-19T09:40:07+00:00",
-      "summary": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "c4d643bd33eb",
       "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
       "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
@@ -127,31 +139,6 @@
       "is_injury_related": false
     },
     {
-      "id": "a235086f9485",
-      "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
-      "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
-      "source": "The Guardian",
-      "published_at": "2026-12-19T08:00:31+00:00",
-      "summary": "Title near-miss was a pointer, not a one-off as Tony Bloom’s influence beds in before trip to leaders Rangers on Sunday It was the wasting of a once-in-a-lifetime opportunity. Or so they said. The epic fallout attached to the conclusion of the last Scottish football season came a",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "a1e2eea379ae",
-      "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
-      "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
-      "source": "The Guardian",
-      "published_at": "2026-12-19T04:21:53+00:00",
-      "summary": "Mathías Laborda scores winner after coming on as sub Future of Whitecaps in Vancouver remains uncertain Revolution lose sixth championship game, tying record You’d be forgiven if you witnessed the scenes in Vancouver on Friday night – 54,620 fans singing in full voice for a team ",
-      "teams": [
-        "Uruguay",
-        "England"
-      ],
-      "is_injury_related": true
-    },
-    {
       "id": "f53a32797357",
       "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
       "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
@@ -162,20 +149,6 @@
         "USA",
         "Belgium",
         "Portugal"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "66770f492e72",
-      "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
-      "url": "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights",
-      "source": "The Guardian",
-      "published_at": "2026-12-18T14:48:32+00:00",
-      "summary": "Mamdani among politicians to criticize TV rights deal Streamer says matches will air for free in parks, bars Netflix has no plans to sub-license World Cup games to a free-to-air broadcaster despite calls from US politicians to do so. Fifa announced on Thursday that Netflix has wo",
-      "teams": [
-        "USA",
-        "Spain",
-        "England"
       ],
       "is_injury_related": false
     },
