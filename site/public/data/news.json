@@ -1,19 +1,32 @@
 {
-  "generated_at": "2026-12-21T22:33:24.456348+00:00",
+  "generated_at": "2026-12-22T03:52:19.522405+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
     {
+      "id": "b5a7d6407a5c",
+      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T00:07:19+00:00",
+      "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
+      "teams": [
+        "Brazil"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "7857fe629c8a",
       "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
       "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
       "source": "The Guardian",
       "published_at": "2026-12-21T22:00:56+00:00",
-      "summary": "Emiliano Martínez was not at his most diplomatic when he said the weather in Birmingham reminded him of a cemetery, but there is plenty of life in his old side. This was Unai Emery’s Aston Villa at their smartest – clinical, organised and determined even after losing João Gomes t",
+      "summary": "Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the Argentina goalkeeper’s old side. This was Unai Emery’s Aston Villa at their clinical, clever best, even after t",
       "teams": [
-        "Brazil"
+        "Brazil",
+        "Argentina"
       ],
       "is_injury_related": false
     },
