@@ -1,10 +1,109 @@
 {
-  "generated_at": "2026-12-22T11:26:37.883112+00:00",
+  "generated_at": "2026-12-22T19:13:52.849644+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "53e228041978",
+      "title": "Bellingham takes nan as he is honoured by hometown",
+      "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T17:29:46+00:00",
+      "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "c1d549110dbe",
+      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+      "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+      "source": "The Guardian",
+      "published_at": "2026-12-22T16:32:04+00:00",
+      "summary": "‘I made the best memories of my career here,’ striker says Australia forward signs three-and-a-half-year contract Chelsea have re-signed Sam Kerr on a three-and-a-half-year contract from Gotham FC after completing a shock transfer deal with the NWSL side. The Guardian revealed on",
+      "teams": [
+        "Australia",
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "5e0b97c95c29",
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T16:30:02+00:00",
+      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+      "teams": [
+        "Australia"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "aaa9d9bd7d24",
+      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+      "source": "The Guardian",
+      "published_at": "2026-12-22T15:57:53+00:00",
+      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s",
+      "teams": [
+        "Argentina"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "e427e0c76cfd",
+      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+      "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+      "source": "The Guardian",
+      "published_at": "2026-12-22T15:49:52+00:00",
+      "summary": "Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesday. Bellingham, whose",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "fe2ab5ae4dc9",
+      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+      "source": "The Guardian",
+      "published_at": "2026-12-22T15:47:35+00:00",
+      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final",
+      "teams": [
+        "Spain"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "f0f875938ea3",
+      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T15:33:06+00:00",
+      "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+      "teams": [
+        "Qatar",
+        "Saudi Arabia"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "e1a77598edff",
+      "title": "Scotland forward Davidson to join Tottenham",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T14:43:21+00:00",
+      "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
+      "teams": [
+        "Scotland",
+        "Norway"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "e8516b998b1e",
       "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
@@ -56,7 +155,7 @@
     },
     {
       "id": "40943b41cb44",
-      "title": "Podcast: Unsung Heroes to Superstars - the 2026 awards",
+      "title": "Podcast: Unsung heroes to superstars - the 2026 awards",
       "url": "https://www.bbc.co.uk/sounds/play/p0pvkkm0",
       "source": "BBC Sport",
       "published_at": "2026-12-22T08:00:00+00:00",
@@ -114,21 +213,6 @@
       "teams": [
         "Mexico",
         "Brazil"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "a765c13a0f84",
-      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
-      "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
-      "source": "The Guardian",
-      "published_at": "2026-12-21T17:20:40+00:00",
-      "summary": "The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sides Before wading through the hand-wringing about the ambition of US Soccer’s appointment of Roberto Martínez, let’s start with the",
-      "teams": [
-        "USA",
-        "Belgium",
-        "Spain",
-        "Portugal"
       ],
       "is_injury_related": false
     },
@@ -194,18 +278,6 @@
       "is_injury_related": false
     },
     {
-      "id": "2faa5e507b43",
-      "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
-      "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
-      "source": "The Guardian",
-      "published_at": "2026-12-21T11:23:21+00:00",
-      "summary": "Brazil forward has been out in cold since start of season Deal to Turkish club would include €2m in add-ons Tottenham have agreed a deal with Trabzonspor for the sale of Richarlison in January for €10m plus €2m in add-ons. Spurs are keen for the Brazil forward to accept the move,",
-      "teams": [
-        "Brazil"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "00005028a66c",
       "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
       "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
@@ -218,30 +290,6 @@
       "is_injury_related": true
     },
     {
-      "id": "c3cac5ce482c",
-      "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
-      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
-      "source": "The Guardian",
-      "published_at": "2026-12-21T11:08:29+00:00",
-      "summary": "Australia striker is club’s joint all-time top goalscorer Gotham likely to demand large fee for 33-year-old Chelsea are exploring the possibility of re-signing Sam Kerr in January, the Guardian can reveal. The 33-year-old Australia forward left Chelsea at the end of last season a",
-      "teams": [
-        "Australia"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "bfa7dbc8f054",
-      "title": "Tottenham agree to sell Richarlison to Trabzonspor",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-21T10:44:59+00:00",
-      "summary": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
-      "teams": [
-        "Brazil"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "efd2e03c35b3",
       "title": "Pocognoli - from humble beginnings to Scotland job",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo",
@@ -251,30 +299,6 @@
       "teams": [
         "Scotland",
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "be03578adaff",
-      "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-20T18:43:07+00:00",
-      "summary": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "5e70f5ec2cc0",
-      "title": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
-      "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report",
-      "source": "The Guardian",
-      "published_at": "2026-12-20T16:37:22+00:00",
-      "summary": "Albeit nobody was willing to admit it, this was the result that ends Hearts’ hopes of ending a four-decade wait for a non‑Old Firm side to be crowned champions of Scotland. For this season, at least. Derek McInnes is presiding over a relentless, powerful Rangers side who are now ",
-      "teams": [
-        "Scotland"
       ],
       "is_injury_related": false
     },
@@ -398,19 +422,6 @@
       "published_at": "2026-12-10T12:31:14+00:00",
       "summary": "Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool Rate, review, share on Apple Podcasts and join the conversation on email . On the podcast ",
       "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "a5168b5a3562",
-      "title": "Manager ins and outs - 2026-27",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-08T16:07:51+00:00",
-      "summary": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
-      "teams": [
-        "Scotland",
         "England"
       ],
       "is_injury_related": false
