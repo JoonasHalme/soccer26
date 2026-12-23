@@ -1,10 +1,95 @@
 {
-  "generated_at": "2026-12-22T19:13:52.849644+00:00",
+  "generated_at": "2026-12-23T00:25:37.586557+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian"
+    "The Guardian",
+    "ESPN"
   ],
   "items": [
+    {
+      "id": "ad4a6914ce4b",
+      "title": "Maradona doctors, caregivers get 3-10 year prison sentences",
+      "url": "https://www.espn.com/soccer/story/_/id/50858656/diego-maradona-doctors-caregivers-prison-sentences",
+      "source": "ESPN",
+      "published_at": "2026-12-22T22:57:22+00:00",
+      "summary": "Six healthcare professionals were sentenced to prison terms from three to 10 years by an Argentine court for their roles in the 2020 death of Diego Maradona.",
+      "teams": [
+        "Argentina"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "59deb0d95276",
+      "title": "Sources: Phil Neville among contenders for Columbus Flight coach job in NWSL",
+      "url": "https://www.espn.com/soccer/story/_/id/50857647/phil-neville-columbus-flight-nwsl",
+      "source": "ESPN",
+      "published_at": "2026-12-22T22:57:22+00:00",
+      "summary": "Former England women's manager Phil Neville is on the shortlist of names in consideration to become the first head coach of 2028 NWSL expansion team Columbus Flight, multiple sources confirmed to ESPN.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "59f23f14666c",
+      "title": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
+      "url": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
+      "source": "The Guardian",
+      "published_at": "2026-12-22T22:27:36+00:00",
+      "summary": "Inter 1-2 Lazio (Spence 76; Isaksen 29, 56) Djed Spence scores late on to set up tense finish The Serie A leaders, Lazio, survived a late Inter onslaught to clinch a ⁠thrilling victory in the Italian Supercoppa thanks to Gustav Isaksen’s double and Christos Mandas’ string ⁠of stu",
+      "teams": [
+        "Saudi Arabia"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "b6e6210528cf",
+      "title": "England assistant Anthony Barry in talks to become Ipswich manager",
+      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+      "source": "The Guardian",
+      "published_at": "2026-12-22T20:58:10+00:00",
+      "summary": "Barry closes in on first senior managerial role Gary O’Neil was sacked after 4-0 loss by Brighton Ipswich are close to appointing Anthony Barry, who is currently Thomas Tuchel’s assistant with the England men’s team, as their new manager in a bid to salvage their faltering Premie",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "9bfe0b7c7877",
+      "title": "Ipswich close to appointing England assistant Barry",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T20:19:51+00:00",
+      "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "7f3d34cb161e",
+      "title": "Man Utd consider move for England striker Toney",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T19:46:42+00:00",
+      "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "5e0b97c95c29",
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T19:28:20+00:00",
+      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+      "teams": [
+        "Australia"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "53e228041978",
       "title": "Bellingham takes nan as he is honoured by hometown",
@@ -18,25 +103,24 @@
       "is_injury_related": false
     },
     {
+      "id": "7d0e09c06d78",
+      "title": "Court upholds Rubiales conviction over World Cup kiss",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-22T16:41:08+00:00",
+      "summary": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
+      "teams": [
+        "Spain"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "c1d549110dbe",
       "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
       "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
       "source": "The Guardian",
       "published_at": "2026-12-22T16:32:04+00:00",
-      "summary": "‘I made the best memories of my career here,’ striker says Australia forward signs three-and-a-half-year contract Chelsea have re-signed Sam Kerr on a three-and-a-half-year contract from Gotham FC after completing a shock transfer deal with the NWSL side. The Guardian revealed on",
-      "teams": [
-        "Australia",
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "5e0b97c95c29",
-      "title": "Kerr to rejoin Chelsea - just six months after leaving",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-22T16:30:02+00:00",
-      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+      "summary": "‘I made the best memories of my career here,’ striker says Australia forward signs three-and-a-half-year contract Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract after completing a shock transfer deal with the NWSL side. It was revealed on Monda",
       "teams": [
         "Australia"
       ],
@@ -105,6 +189,18 @@
       "is_injury_related": false
     },
     {
+      "id": "937c086686fe",
+      "title": "Welcome to the world's smallest soccer league, where the same two teams play every single week",
+      "url": "https://www.espn.com/soccer/story/_/id/50368109/the-worlds-smallest-soccer-league-isles-scilly-two-teams-garrison-gunners-woolpack-wanderers",
+      "source": "ESPN",
+      "published_at": "2026-12-22T10:41:26+00:00",
+      "summary": "The Isles of Scilly, 30 miles off England's southwest coast, is proudly home to a league comprising two teams that play each other 24 times a season.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "e8516b998b1e",
       "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
       "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
@@ -138,6 +234,18 @@
       "summary": "Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos.",
       "teams": [
         "Brazil"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "2f5e40b93b30",
+      "title": "How Roberto Martinez will be different to Mauricio Pochettino for the USMNT",
+      "url": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
+      "source": "ESPN",
+      "published_at": "2026-12-22T08:10:49+00:00",
+      "summary": "Hiring Martinez is mainly about reaching World Cup quarterfinals. Can he improve on Poch's foundations?",
+      "teams": [
+        "USA"
       ],
       "is_injury_related": false
     },
@@ -217,6 +325,18 @@
       "is_injury_related": false
     },
     {
+      "id": "75a77d7c284f",
+      "title": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
+      "url": "https://www.espn.com/soccer/story/_/id/50823420/relocation-vancouver-whitecaps-win-mls-cup",
+      "source": "ESPN",
+      "published_at": "2026-12-21T15:33:16+00:00",
+      "summary": "There's no guarantee the Whitecaps will stay in Vancouver, but on Friday, that didn't matter: They beat the New England Revolution to lift MLS Cup.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "837c9f5ac8f5",
       "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o",
@@ -229,19 +349,6 @@
       "is_injury_related": false
     },
     {
-      "id": "6fa8a3eefa37",
-      "title": "Martinez confirmed as new USA manager",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-21T14:52:15+00:00",
-      "summary": "Former Portugal boss Roberto Martinez confirmed as the new USA national team manager.",
-      "teams": [
-        "USA",
-        "Portugal"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "32f73e0070b6",
       "title": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
       "url": "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
@@ -250,30 +357,6 @@
       "summary": "Max Rushden is joined by John Brewin , Barney Ronay and Jordan Jarrett-Bryan to discuss the latest Premier League action Continue reading...",
       "teams": [
         "Jordan"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "b871e221e742",
-      "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
-      "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
-      "source": "The Guardian",
-      "published_at": "2026-12-21T13:43:56+00:00",
-      "summary": "Club’s film-producer owner lets rip on social media and in a TV phone-in after another disappointing Serie A result Twas the last round before Christmas, but Serie A showed no signs of calming down. Lazio, whose year began with fans accusing their owner of denying them the right ",
-      "teams": [
-        "Portugal"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "5ce64aa19a93",
-      "title": "England assistant Barry on Ipswich job shortlist",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-21T12:35:27+00:00",
-      "summary": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
-      "teams": [
-        "England"
       ],
       "is_injury_related": false
     },
@@ -291,7 +374,7 @@
     },
     {
       "id": "efd2e03c35b3",
-      "title": "Pocognoli - from humble beginnings to Scotland job",
+      "title": "Pocognoli on love for 'good project' and not being 'rigid' with tactics",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo",
       "source": "BBC Sport",
       "published_at": "2026-12-21T09:20:06+00:00",
