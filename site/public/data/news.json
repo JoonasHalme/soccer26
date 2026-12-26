@@ -1,10 +1,87 @@
 {
-  "generated_at": "2026-12-26T16:17:15.124137+00:00",
+  "generated_at": "2026-12-26T20:49:00.038133+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian"
+    "The Guardian",
+    "ESPN"
   ],
   "items": [
+    {
+      "id": "f2dc5cf4fb8e",
+      "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-26T20:21:21+00:00",
+      "summary": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
+      "teams": [
+        "Germany",
+        "Croatia"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "055c26b86baa",
+      "title": "Podcast: Sportsound reaction to Boxing Day Scottish Premiership games",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pw7s1l",
+      "source": "BBC Sport",
+      "published_at": "2026-12-26T20:20:00+00:00",
+      "summary": "Reaction to Boxing Day's matches with wins for Rangers, Dundee, Dundee Utd and Aberdeen.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "a7707d8490d1",
+      "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
+      "url": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa",
+      "source": "ESPN",
+      "published_at": "2026-12-26T20:01:08+00:00",
+      "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a tournament in northern South Africa.",
+      "teams": [
+        "South Africa"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "6db657553859",
+      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+      "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+      "source": "The Guardian",
+      "published_at": "2026-12-26T20:00:30+00:00",
+      "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no team in the Premier League is playing especially well. Only Hull had won their previous two games going i",
+      "teams": [
+        "Mexico",
+        "Egypt",
+        "Argentina",
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "3bf51027d21e",
+      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
+      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "source": "The Guardian",
+      "published_at": "2026-12-26T17:52:40+00:00",
+      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the",
+      "teams": [
+        "Jordan"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "7260048d3b60",
+      "title": "Scottish roundup: Rangers crush Kilmarnock to go four points clear at top",
+      "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+      "source": "The Guardian",
+      "published_at": "2026-12-26T17:19:19+00:00",
+      "summary": "Leaders secure 10th successive win in all competitions Celtic’s late equaliser denies Motherwell historic victory Rangers stretched their lead at the top of the Scottish Premiership to four points with a crushing 4-1 win over Kilmarnock at Rugby Park. Already buoyed by Celtic’s d",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "079f8dcf123e",
       "title": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
@@ -14,6 +91,30 @@
       "summary": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift the club off the bottom of the table. Pochettino host Oliver ",
       "teams": [
         "Argentina"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "0a323aef45ff",
+      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+      "source": "ESPN",
+      "published_at": "2026-12-26T08:39:51+00:00",
+      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "db4ed912c0f3",
+      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
+      "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+      "source": "ESPN",
+      "published_at": "2026-12-26T08:39:51+00:00",
+      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+      "teams": [
+        "USA"
       ],
       "is_injury_related": false
     },
@@ -31,19 +132,6 @@
       "is_injury_related": true
     },
     {
-      "id": "391af1ebef6b",
-      "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-26T08:27:40+00:00",
-      "summary": "Joe Hart has seen and done it all, winning trophies in England and Scotland and representing his country at major tournaments. He tells Kelly Somers about his highs and lows.",
-      "teams": [
-        "Scotland",
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "ec79a6e10968",
       "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
       "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
@@ -56,48 +144,12 @@
       "is_injury_related": false
     },
     {
-      "id": "6ccec564bdc9",
-      "title": "66 goals in 10 games - the most remarkable day in English football history?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-25T12:02:24+00:00",
-      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "7598a28f1c87",
       "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
       "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
       "source": "The Guardian",
       "published_at": "2026-12-25T11:00:51+00:00",
       "summary": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and u",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "77739c801671",
-      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-24T16:25:39+00:00",
-      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
-      "teams": [
-        "Brazil"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "a3364c7f98e8",
-      "title": "Barry to remain with England as Ipswich move off",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-24T12:59:24+00:00",
-      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
       "teams": [
         "England"
       ],
@@ -176,55 +228,6 @@
         "Spain",
         "France",
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "a06c03cf1169",
-      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
-      "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
-      "source": "The Guardian",
-      "published_at": "2026-12-23T23:26:01+00:00",
-      "summary": "Hoult had been diagnosed with stage four cancer Baggies, Derby and Leicester pay tribute to star Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54. Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, in Septem",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "272a212efa46",
-      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-23T19:20:34+00:00",
-      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
-      "teams": [
-        "Saudi Arabia"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "611051dcbff0",
-      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
-      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
-      "source": "The Guardian",
-      "published_at": "2026-12-23T19:00:40+00:00",
-      "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in",
-      "teams": [
-        "Netherlands"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "e7ac6fa0b563",
-      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
-      "url": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
-      "source": "The Guardian",
-      "published_at": "2026-12-23T13:05:42+00:00",
-      "summary": "34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin du",
-      "teams": [
-        "Brazil",
-        "Netherlands"
       ],
       "is_injury_related": false
     },
@@ -339,18 +342,6 @@
         "Spain"
       ],
       "is_injury_related": true
-    },
-    {
-      "id": "837c9f5ac8f5",
-      "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-21T15:18:02+00:00",
-      "summary": "Watch the best of the action from the weekend's action in the Scottish Championship, League 1 and League 2.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
     },
     {
       "id": "32f73e0070b6",
