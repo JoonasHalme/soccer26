@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-26T20:49:00.038133+00:00",
+  "generated_at": "2026-12-27T00:38:20.661103+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian",
-    "ESPN"
+    "The Guardian"
   ],
   "items": [
+    {
+      "id": "2896ac0d8ed1",
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-26T21:16:32+00:00",
+      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "f2dc5cf4fb8e",
       "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
@@ -18,30 +29,6 @@
         "Croatia"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "055c26b86baa",
-      "title": "Podcast: Sportsound reaction to Boxing Day Scottish Premiership games",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pw7s1l",
-      "source": "BBC Sport",
-      "published_at": "2026-12-26T20:20:00+00:00",
-      "summary": "Reaction to Boxing Day's matches with wins for Rangers, Dundee, Dundee Utd and Aberdeen.",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "a7707d8490d1",
-      "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
-      "url": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa",
-      "source": "ESPN",
-      "published_at": "2026-12-26T20:01:08+00:00",
-      "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a tournament in northern South Africa.",
-      "teams": [
-        "South Africa"
-      ],
-      "is_injury_related": true
     },
     {
       "id": "6db657553859",
@@ -57,6 +44,18 @@
         "England"
       ],
       "is_injury_related": false
+    },
+    {
+      "id": "53c59d8dac2c",
+      "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+      "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+      "source": "The Guardian",
+      "published_at": "2026-12-26T19:41:09+00:00",
+      "summary": "Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory. They rued chances missed, Alexis Mac Allister’s header the sole conversion from 21 efforts before John Egan’s equaliser meant Liverpool ar",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
     },
     {
       "id": "3bf51027d21e",
@@ -95,43 +94,6 @@
       "is_injury_related": false
     },
     {
-      "id": "0a323aef45ff",
-      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
-      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
-      "source": "ESPN",
-      "published_at": "2026-12-26T08:39:51+00:00",
-      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
-      "teams": [
-        "USA"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "db4ed912c0f3",
-      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
-      "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
-      "source": "ESPN",
-      "published_at": "2026-12-26T08:39:51+00:00",
-      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
-      "teams": [
-        "USA"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "e41c4dc270f4",
-      "title": "Celtic keen on Gannon-Doak loan return - gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv6223n5d8lyo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-26T08:39:41+00:00",
-      "summary": "Celtic keen on temporary deal for Scotland winger and expected to bid for France-based midfielder...",
-      "teams": [
-        "Scotland",
-        "France"
-      ],
-      "is_injury_related": true
-    },
-    {
       "id": "ec79a6e10968",
       "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
       "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
@@ -164,19 +126,6 @@
       "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leav",
       "teams": [
         "Sweden"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "8b847a34814e",
-      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
-      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
-      "source": "The Guardian",
-      "published_at": "2026-12-24T12:00:26+00:00",
-      "summary": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the Sout",
-      "teams": [
-        "Brazil",
-        "Uruguay"
       ],
       "is_injury_related": false
     },
@@ -314,20 +263,6 @@
       "teams": [
         "Scotland",
         "Norway"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "20af302dc98c",
-      "title": "The teenager capped by three countries and tipped to replace Kane",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-22T07:31:03+00:00",
-      "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
-      "teams": [
-        "France",
-        "Portugal",
-        "England"
       ],
       "is_injury_related": false
     },
