@@ -1,10 +1,84 @@
 {
-  "generated_at": "2026-12-27T07:05:46.232653+00:00",
+  "generated_at": "2026-12-27T14:29:56.295144+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian"
+    "The Guardian",
+    "ESPN"
   ],
   "items": [
+    {
+      "id": "4a2db03f4ba2",
+      "title": "Coventry City v Chelsea: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+      "source": "The Guardian",
+      "published_at": "2026-12-27T14:14:33+00:00",
+      "summary": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael Frank Lampard , Coventry manager, has also spoken pre-match. Rudoni is struggling with a knock to his shoulder, but fit enough for the bench: Rudoni had his shoulder operated on ",
+      "teams": [
+        "Scotland",
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "96eaee0d12e2",
+      "title": "River Plate top attendance rankings, beat Man United, Bayern, Inter",
+      "url": "https://www.espn.com/soccer/story/_/id/50886178/river-plate-football-attendance-record",
+      "source": "ESPN",
+      "published_at": "2026-12-27T10:50:53+00:00",
+      "summary": "Argentine football team River Plate has topped the global football attendance rankings for a fourth consecutive year with an average of 85,018 spectators per home match.",
+      "teams": [
+        "Argentina"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "0a323aef45ff",
+      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+      "source": "ESPN",
+      "published_at": "2026-12-27T09:43:35+00:00",
+      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "db4ed912c0f3",
+      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
+      "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+      "source": "ESPN",
+      "published_at": "2026-12-27T09:43:35+00:00",
+      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "5f783dfed84f",
+      "title": "Chiakha ready for move amid links to Celtic - gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-27T08:40:07+00:00",
+      "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
+      "teams": [
+        "Norway"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "4e57d21a517b",
+      "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-26T21:33:58+00:00",
+      "summary": "Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "2896ac0d8ed1",
       "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
@@ -114,18 +188,6 @@
       "summary": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and u",
       "teams": [
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "1ccd40c89742",
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
-      "source": "The Guardian",
-      "published_at": "2026-12-24T12:05:55+00:00",
-      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leav",
-      "teams": [
-        "Sweden"
       ],
       "is_injury_related": false
     },
