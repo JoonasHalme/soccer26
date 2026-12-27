@@ -1,71 +1,58 @@
 {
-  "generated_at": "2026-12-27T14:29:56.295144+00:00",
+  "generated_at": "2026-12-27T19:40:26.055239+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian",
-    "ESPN"
+    "The Guardian"
   ],
   "items": [
     {
-      "id": "4a2db03f4ba2",
-      "title": "Coventry City v Chelsea: Premier League – live",
-      "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T14:14:33+00:00",
-      "summary": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael Frank Lampard , Coventry manager, has also spoken pre-match. Rudoni is struggling with a knock to his shoulder, but fit enough for the bench: Rudoni had his shoulder operated on ",
+      "id": "ee393716d9c7",
+      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-27T16:20:12+00:00",
+      "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
       "teams": [
-        "Scotland",
         "England"
       ],
-      "is_injury_related": true
-    },
-    {
-      "id": "96eaee0d12e2",
-      "title": "River Plate top attendance rankings, beat Man United, Bayern, Inter",
-      "url": "https://www.espn.com/soccer/story/_/id/50886178/river-plate-football-attendance-record",
-      "source": "ESPN",
-      "published_at": "2026-12-27T10:50:53+00:00",
-      "summary": "Argentine football team River Plate has topped the global football attendance rankings for a fourth consecutive year with an average of 85,018 spectators per home match.",
-      "teams": [
-        "Argentina"
-      ],
       "is_injury_related": false
     },
     {
-      "id": "0a323aef45ff",
-      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
-      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
-      "source": "ESPN",
-      "published_at": "2026-12-27T09:43:35+00:00",
-      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
+      "id": "f18ae081277f",
+      "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+      "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+      "source": "The Guardian",
+      "published_at": "2026-12-27T16:07:39+00:00",
+      "summary": "For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was grounded by a knee injury and required medical treatment before heading down the tunnel after a brief word with",
       "teams": [
-        "USA"
+        "Brazil"
       ],
       "is_injury_related": true
     },
     {
-      "id": "db4ed912c0f3",
-      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
-      "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
-      "source": "ESPN",
-      "published_at": "2026-12-27T09:43:35+00:00",
-      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
-      "teams": [
-        "USA"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "5f783dfed84f",
-      "title": "Chiakha ready for move amid links to Celtic - gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o",
+      "id": "8cde19692c72",
+      "title": "Reaction as Hearts edge by Hibs in Edinburgh derby",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwb7xc",
       "source": "BBC Sport",
-      "published_at": "2026-12-27T08:40:07+00:00",
-      "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
+      "published_at": "2026-12-27T15:31:00+00:00",
+      "summary": "Richard Gordon and the team review Hearts 1-0 Hibs in the Scottish Premiership",
       "teams": [
-        "Norway"
+        "Scotland"
       ],
-      "is_injury_related": true
+      "is_injury_related": false
+    },
+    {
+      "id": "7260048d3b60",
+      "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+      "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+      "source": "The Guardian",
+      "published_at": "2026-12-27T14:47:35+00:00",
+      "summary": "Win keeps Hearts in third as Hibs stay joint-bottom Saturday: Rangers win takes advantage of Celtic slip Jordi Altena scored a magnificent free-kick as Hearts closed the gap on second-placed Celtic to six points with a 1-0 Edinburgh derby victory at home to city rivals Hibernian.",
+      "teams": [
+        "Scotland",
+        "Netherlands"
+      ],
+      "is_injury_related": false
     },
     {
       "id": "4e57d21a517b",
@@ -110,7 +97,7 @@
       "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
       "source": "The Guardian",
       "published_at": "2026-12-26T20:00:30+00:00",
-      "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no team in the Premier League is playing especially well. Only Hull had won their previous two games going i",
+      "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going i",
       "teams": [
         "Mexico",
         "Egypt",
@@ -140,18 +127,6 @@
       "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the",
       "teams": [
         "Jordan"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "7260048d3b60",
-      "title": "Scottish roundup: Rangers crush Kilmarnock to go four points clear at top",
-      "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
-      "source": "The Guardian",
-      "published_at": "2026-12-26T17:19:19+00:00",
-      "summary": "Leaders secure 10th successive win in all competitions Celtic’s late equaliser denies Motherwell historic victory Rangers stretched their lead at the top of the Scottish Premiership to four points with a crushing 4-1 win over Kilmarnock at Rugby Park. Already buoyed by Celtic’s d",
-      "teams": [
-        "Scotland"
       ],
       "is_injury_related": false
     },
@@ -188,6 +163,31 @@
       "summary": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and u",
       "teams": [
         "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "1ccd40c89742",
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+      "source": "The Guardian",
+      "published_at": "2026-12-24T12:05:55+00:00",
+      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leav",
+      "teams": [
+        "Sweden"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "8b847a34814e",
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+      "source": "The Guardian",
+      "published_at": "2026-12-24T12:00:26+00:00",
+      "summary": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the Sout",
+      "teams": [
+        "Brazil",
+        "Uruguay"
       ],
       "is_injury_related": false
     },
@@ -239,6 +239,18 @@
         "Spain",
         "France",
         "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "611051dcbff0",
+      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
+      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+      "source": "The Guardian",
+      "published_at": "2026-12-23T19:00:40+00:00",
+      "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in",
+      "teams": [
+        "Netherlands"
       ],
       "is_injury_related": false
     },
@@ -363,19 +375,6 @@
         "England"
       ],
       "is_injury_related": true
-    },
-    {
-      "id": "c4d643bd33eb",
-      "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
-      "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
-      "source": "The Guardian",
-      "published_at": "2026-12-19T08:00:32+00:00",
-      "summary": "Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach Xaver Schlager, somewhat on brand, is wearing a plain white T-shirt. He is not one for dazzling designer clothes. Or supercars. In fact, somet",
-      "teams": [
-        "Austria",
-        "England"
-      ],
-      "is_injury_related": false
     },
     {
       "id": "f53a32797357",
