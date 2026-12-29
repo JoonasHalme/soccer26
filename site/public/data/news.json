@@ -1,10 +1,23 @@
 {
-  "generated_at": "2026-12-29T01:47:01.319103+00:00",
+  "generated_at": "2026-12-29T09:25:30.148266+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian"
+    "The Guardian",
+    "ESPN"
   ],
   "items": [
+    {
+      "id": "a2a5830333df",
+      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+      "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T08:00:43+00:00",
+      "summary": "Having initially defended his goalkeeper, Manchester City manager cannot allow his error-strewn run to continue Gianluigi Donnarumma’s dose of the goalkeeping yips throws up a series of questions. First, just who is Gerónimo Rulli, the backup Manchester City keeper in line to rep",
+      "teams": [
+        "Argentina"
+      ],
+      "is_injury_related": true
+    },
     {
       "id": "827074a74b0e",
       "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
@@ -19,7 +32,7 @@
     },
     {
       "id": "a6d1116ca160",
-      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
+      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
       "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
       "source": "The Guardian",
       "published_at": "2026-12-28T21:00:29+00:00",
@@ -51,6 +64,18 @@
       "teams": [
         "Mexico",
         "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "14eb53c8e76a",
+      "title": "Popovic steps down as Socceroos boss: 'Greatest honor of my coaching career'",
+      "url": "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss",
+      "source": "ESPN",
+      "published_at": "2026-12-28T17:52:21+00:00",
+      "summary": "The Socceroos are without a coach after Football Australia confirmed on Monday that out-of-contract Tony Popovic will depart his role and take up a new position in club football.",
+      "teams": [
+        "Australia"
       ],
       "is_injury_related": false
     },
@@ -166,14 +191,26 @@
       "is_injury_related": true
     },
     {
-      "id": "8cde19692c72",
-      "title": "Reaction as Hearts edge by Hibs in Edinburgh derby",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pwb7xc",
-      "source": "BBC Sport",
-      "published_at": "2026-12-27T15:31:00+00:00",
-      "summary": "Richard Gordon and the team review Hearts 1-0 Hibs in the Scottish Premiership",
+      "id": "0a323aef45ff",
+      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+      "source": "ESPN",
+      "published_at": "2026-12-27T09:43:35+00:00",
+      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
       "teams": [
-        "Scotland"
+        "USA"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "db4ed912c0f3",
+      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
+      "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+      "source": "ESPN",
+      "published_at": "2026-12-27T09:43:35+00:00",
+      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+      "teams": [
+        "USA"
       ],
       "is_injury_related": false
     },
