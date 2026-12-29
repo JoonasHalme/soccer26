@@ -1,44 +1,19 @@
 {
-  "generated_at": "2026-12-29T17:55:38.291888+00:00",
+  "generated_at": "2026-12-29T23:28:56.935147+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian",
-    "ESPN"
+    "The Guardian"
   ],
   "items": [
     {
-      "id": "6cfbc49ece0e",
-      "title": "Pochettino hints Balogun ban U-turn wasn't due to Trump",
-      "url": "https://www.espn.com/soccer/story/_/id/50909273/mauricio-pochettino-balogun-world-cup",
-      "source": "ESPN",
-      "published_at": "2026-12-29T17:35:59+00:00",
-      "summary": "Former USMNT coach Mauricio Pochettino suggested FIFA's decision to overturn Folarin Balogun's suspension during the World Cup was not caused by an intervention from President Donald Trump.",
+      "id": "8227ab1dc6c8",
+      "title": "Key questions for Wednesday's Scottish Premiership",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq200gxy4r3jo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-29T22:01:57+00:00",
+      "summary": "What should we look out for in Wednesday's six Scottish Premiership fixtures?",
       "teams": [
-        "USA"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "551946496021",
-      "title": "Sporting KC appoints reigning Dutch coach of the year Schreuder",
-      "url": "https://www.espn.com/soccer/story/_/id/50910773/mls-sporting-kansas-city-coach-dick-schreuder-nec-nijmegen",
-      "source": "ESPN",
-      "published_at": "2026-12-29T17:35:59+00:00",
-      "summary": "Sporting Kansas City has hired Dick Schreuder, the reigning coach of the year in the top Dutch league, from NEC Nijmegen.",
-      "teams": [
-        "Netherlands"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "1c25e8843a48",
-      "title": "Mexico striker Quiñones' wife Ana Gabriela Esparza Flores dies, tributes pour in",
-      "url": "https://www.espn.com/soccer/story/_/id/50908397/julian-quinones-wife-ana-gabriela",
-      "source": "ESPN",
-      "published_at": "2026-12-29T17:35:59+00:00",
-      "summary": "Ana Gabriela Esparza Flores, the wife of Julián Quiñones, has died and tributes have flooded in to pay respect to her.",
-      "teams": [
-        "Mexico"
+        "Scotland"
       ],
       "is_injury_related": false
     },
@@ -140,18 +115,6 @@
       "is_injury_related": false
     },
     {
-      "id": "770796ec979c",
-      "title": "EFL preview: Goodbye or good riddance to 2026?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-28T19:25:13+00:00",
-      "summary": "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "b72b0bd18fd7",
       "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
       "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
@@ -166,7 +129,7 @@
     },
     {
       "id": "61aab827b09f",
-      "title": "Hibs hit with double stand closure over pyrotechnics displays",
+      "title": "Hibs hit with double stand closure over pyro displays",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o",
       "source": "BBC Sport",
       "published_at": "2026-12-28T15:30:19+00:00",
@@ -252,57 +215,6 @@
       "is_injury_related": false
     },
     {
-      "id": "0a323aef45ff",
-      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
-      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
-      "source": "ESPN",
-      "published_at": "2026-12-27T09:43:35+00:00",
-      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
-      "teams": [
-        "USA"
-      ],
-      "is_injury_related": true
-    },
-    {
-      "id": "db4ed912c0f3",
-      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
-      "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
-      "source": "ESPN",
-      "published_at": "2026-12-27T09:43:35+00:00",
-      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
-      "teams": [
-        "USA"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "6db657553859",
-      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
-      "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
-      "source": "The Guardian",
-      "published_at": "2026-12-26T20:00:30+00:00",
-      "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going i",
-      "teams": [
-        "Mexico",
-        "Egypt",
-        "Argentina",
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "ec79a6e10968",
-      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "source": "The Guardian",
-      "published_at": "2026-12-25T22:30:04+00:00",
-      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c",
-      "teams": [
-        "Switzerland"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "6ccec564bdc9",
       "title": "66 goals in 10 games - the most remarkable day in English football history?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
@@ -311,19 +223,6 @@
       "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
       "teams": [
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "8b847a34814e",
-      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
-      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
-      "source": "The Guardian",
-      "published_at": "2026-12-24T12:00:26+00:00",
-      "summary": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the Sout",
-      "teams": [
-        "Brazil",
-        "Uruguay"
       ],
       "is_injury_related": false
     },
