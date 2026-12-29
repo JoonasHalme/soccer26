@@ -1,11 +1,96 @@
 {
-  "generated_at": "2026-12-29T09:25:30.148266+00:00",
+  "generated_at": "2026-12-29T17:55:38.291888+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian",
     "ESPN"
   ],
   "items": [
+    {
+      "id": "6cfbc49ece0e",
+      "title": "Pochettino hints Balogun ban U-turn wasn't due to Trump",
+      "url": "https://www.espn.com/soccer/story/_/id/50909273/mauricio-pochettino-balogun-world-cup",
+      "source": "ESPN",
+      "published_at": "2026-12-29T17:35:59+00:00",
+      "summary": "Former USMNT coach Mauricio Pochettino suggested FIFA's decision to overturn Folarin Balogun's suspension during the World Cup was not caused by an intervention from President Donald Trump.",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "551946496021",
+      "title": "Sporting KC appoints reigning Dutch coach of the year Schreuder",
+      "url": "https://www.espn.com/soccer/story/_/id/50910773/mls-sporting-kansas-city-coach-dick-schreuder-nec-nijmegen",
+      "source": "ESPN",
+      "published_at": "2026-12-29T17:35:59+00:00",
+      "summary": "Sporting Kansas City has hired Dick Schreuder, the reigning coach of the year in the top Dutch league, from NEC Nijmegen.",
+      "teams": [
+        "Netherlands"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "1c25e8843a48",
+      "title": "Mexico striker Quiñones' wife Ana Gabriela Esparza Flores dies, tributes pour in",
+      "url": "https://www.espn.com/soccer/story/_/id/50908397/julian-quinones-wife-ana-gabriela",
+      "source": "ESPN",
+      "published_at": "2026-12-29T17:35:59+00:00",
+      "summary": "Ana Gabriela Esparza Flores, the wife of Julián Quiñones, has died and tributes have flooded in to pay respect to her.",
+      "teams": [
+        "Mexico"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "dce8ae1f439f",
+      "title": "Celtic not in 'bad shape' for title run-in - Forrest",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-29T16:47:20+00:00",
+      "summary": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "98b99f24b25f",
+      "title": "McInnes warns of Dundee threat to Premiership leaders",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no",
+      "source": "BBC Sport",
+      "published_at": "2026-12-29T14:03:29+00:00",
+      "summary": "Derek McInnes tells his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for granted when Dundee visit on Wednesday.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "27c6c96a8ca5",
+      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-29T14:00:33+00:00",
+      "summary": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "c148e05d9fc9",
+      "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+      "source": "The Guardian",
+      "published_at": "2026-12-29T10:00:46+00:00",
+      "summary": "The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tour",
+      "teams": [
+        "Brazil",
+        "Sweden"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "a2a5830333df",
       "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
@@ -17,6 +102,18 @@
         "Argentina"
       ],
       "is_injury_related": true
+    },
+    {
+      "id": "f577f79d4d12",
+      "title": "Listen: Why do Celtic's numbers not add up? And what now for Hibs?",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwhpmk",
+      "source": "BBC Sport",
+      "published_at": "2026-12-29T08:00:00+00:00",
+      "summary": "Scottish Footbal Debrief - Celtic's statistical puzzle and Hibs' struggle for goals.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
     },
     {
       "id": "827074a74b0e",
@@ -64,18 +161,6 @@
       "teams": [
         "Mexico",
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "14eb53c8e76a",
-      "title": "Popovic steps down as Socceroos boss: 'Greatest honor of my coaching career'",
-      "url": "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss",
-      "source": "ESPN",
-      "published_at": "2026-12-28T17:52:21+00:00",
-      "summary": "The Socceroos are without a coach after Football Australia confirmed on Monday that out-of-contract Tony Popovic will depart his role and take up a new position in club football.",
-      "teams": [
-        "Australia"
       ],
       "is_injury_related": false
     },
@@ -167,30 +252,6 @@
       "is_injury_related": false
     },
     {
-      "id": "ee393716d9c7",
-      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-27T16:20:12+00:00",
-      "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "f18ae081277f",
-      "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-      "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T16:07:39+00:00",
-      "summary": "For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was grounded by a knee injury and required medical treatment before heading down the tunnel after a brief word with",
-      "teams": [
-        "Brazil"
-      ],
-      "is_injury_related": true
-    },
-    {
       "id": "0a323aef45ff",
       "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
       "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
@@ -215,18 +276,6 @@
       "is_injury_related": false
     },
     {
-      "id": "2896ac0d8ed1",
-      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-26T21:16:32+00:00",
-      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "6db657553859",
       "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
       "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
@@ -238,18 +287,6 @@
         "Egypt",
         "Argentina",
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "3bf51027d21e",
-      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
-      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-      "source": "The Guardian",
-      "published_at": "2026-12-26T17:52:40+00:00",
-      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the",
-      "teams": [
-        "Jordan"
       ],
       "is_injury_related": false
     },
@@ -272,18 +309,6 @@
       "source": "BBC Sport",
       "published_at": "2026-12-25T12:02:24+00:00",
       "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-      "teams": [
-        "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "7598a28f1c87",
-      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-      "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
-      "source": "The Guardian",
-      "published_at": "2026-12-25T11:00:51+00:00",
-      "summary": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and u",
       "teams": [
         "England"
       ],
@@ -313,6 +338,19 @@
         "Spain",
         "France",
         "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "e7ac6fa0b563",
+      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
+      "url": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
+      "source": "The Guardian",
+      "published_at": "2026-12-23T13:05:42+00:00",
+      "summary": "34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin du",
+      "teams": [
+        "Brazil",
+        "Netherlands"
       ],
       "is_injury_related": false
     },
