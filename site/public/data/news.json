@@ -1,17 +1,54 @@
 {
-  "generated_at": "2026-12-29T23:28:56.935147+00:00",
+  "generated_at": "2026-12-30T06:06:26.890551+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian"
+    "The Guardian",
+    "ESPN"
   ],
   "items": [
     {
+      "id": "6cfbc49ece0e",
+      "title": "Pochettino hints Balogun ban U-turn wasn't due to Trump",
+      "url": "https://www.espn.com/soccer/story/_/id/50909273/mauricio-pochettino-balogun-world-cup",
+      "source": "ESPN",
+      "published_at": "2026-12-30T03:44:05+00:00",
+      "summary": "Former USMNT coach Mauricio Pochettino suggested FIFA's decision to overturn Folarin Balogun's suspension during the World Cup was not caused by an intervention from President Donald Trump.",
+      "teams": [
+        "USA"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "551946496021",
+      "title": "Sporting KC appoints reigning Dutch coach of the year Schreuder",
+      "url": "https://www.espn.com/soccer/story/_/id/50910773/mls-sporting-kansas-city-coach-dick-schreuder-nec-nijmegen",
+      "source": "ESPN",
+      "published_at": "2026-12-30T03:44:04+00:00",
+      "summary": "Sporting Kansas City has hired Dick Schreuder, the reigning coach of the year in the top Dutch league, from NEC Nijmegen.",
+      "teams": [
+        "Netherlands"
+      ],
+      "is_injury_related": false
+    },
+    {
       "id": "8227ab1dc6c8",
-      "title": "Key questions for Wednesday's Scottish Premiership",
+      "title": "Is O'Neill losing his magic touch? Scottish Premiership key questions",
       "url": "https://www.bbc.co.uk/sport/football/articles/cq200gxy4r3jo",
       "source": "BBC Sport",
       "published_at": "2026-12-29T22:01:57+00:00",
       "summary": "What should we look out for in Wednesday's six Scottish Premiership fixtures?",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "c036e46d8c31",
+      "title": "Why did Scottish clubs fail to vote through youth football changes in 2026?",
+      "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-29T17:30:56+00:00",
+      "summary": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
       "teams": [
         "Scotland"
       ],
@@ -40,18 +77,6 @@
         "Scotland"
       ],
       "is_injury_related": false
-    },
-    {
-      "id": "27c6c96a8ca5",
-      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-29T14:00:33+00:00",
-      "summary": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
-      "teams": [
-        "USA"
-      ],
-      "is_injury_related": true
     },
     {
       "id": "c148e05d9fc9",
@@ -178,18 +203,6 @@
       "is_injury_related": false
     },
     {
-      "id": "c0252cc26e5e",
-      "title": "'Totally obsessed' Fabregas tipped for top as coach",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-28T06:16:24+00:00",
-      "summary": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
-      "teams": [
-        "Spain"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "9637c7acc424",
       "title": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
       "url": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
@@ -203,14 +216,26 @@
       "is_injury_related": false
     },
     {
-      "id": "4909f1308623",
-      "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-      "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
-      "source": "The Guardian",
-      "published_at": "2026-12-27T19:37:18+00:00",
-      "summary": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest When the pitchside announcer declares Old&nbsp;Trafford as “the Theatre of Dreams” there are many raised eyebrows considering the football Manchester United supporters ha",
+      "id": "0a323aef45ff",
+      "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+      "source": "ESPN",
+      "published_at": "2026-12-27T09:43:35+00:00",
+      "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
       "teams": [
-        "Argentina"
+        "USA"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "db4ed912c0f3",
+      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
+      "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+      "source": "ESPN",
+      "published_at": "2026-12-27T09:43:35+00:00",
+      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+      "teams": [
+        "USA"
       ],
       "is_injury_related": false
     },
