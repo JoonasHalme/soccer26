@@ -1,19 +1,94 @@
 {
-  "generated_at": "2026-12-31T10:39:31.989831+00:00",
+  "generated_at": "2026-12-31T18:39:02.979061+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian"
+    "The Guardian",
+    "ESPN"
   ],
   "items": [
     {
-      "id": "1520d9af1dc9",
-      "title": "Hibs' Elding linked with Bologna - gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqy00xgp9l0zo",
+      "id": "7ef82b9478f4",
+      "title": "Madrid say Endrick set for surgery after breaking foot in training",
+      "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid",
+      "source": "ESPN",
+      "published_at": "2026-12-31T18:08:32+00:00",
+      "summary": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session -- which will require surgery.",
+      "teams": [
+        "Brazil"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "88f49bdc4073",
+      "title": "Five great Premier League free transfers, from Gullit to Okocha",
+      "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+      "source": "The Guardian",
+      "published_at": "2026-12-31T18:00:02+00:00",
+      "summary": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best free, we look at another quintet who made a mark without a fee Calvert-Lewin finds ‘flow state’ to continue renaissance An arrival that made it clear English football’s top-flight had well and truly ent",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "80bf2ca45200",
+      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+      "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+      "source": "The Guardian",
+      "published_at": "2026-12-31T13:38:59+00:00",
+      "summary": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Cl",
+      "teams": [
+        "Mexico",
+        "Argentina",
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "3605bd652533",
+      "title": "How late Scottish manager Mackay brought belief back to Blackburn",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o",
       "source": "BBC Sport",
-      "published_at": "2026-12-31T09:18:11+00:00",
-      "summary": "Hibs forward linked with Italian club as Scottish Premiership clubs agree new TV deal.",
+      "published_at": "2026-12-31T13:25:23+00:00",
+      "summary": "BBC Radio Lancashire's Andy Bayes reflects on the life of ex-Blackburn Rovers manager Don Mackay, who has died aged 86.",
       "teams": [
         "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "7fc5c2e4db38",
+      "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
+      "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
+      "source": "The Guardian",
+      "published_at": "2026-12-31T11:38:47+00:00",
+      "summary": "Tenth place a fitting reward for German coach who is juggling competitions and also aware the January window could prove disruptive At last, there is some green among the red and grey strands in Bournemouth’s festive form guide. Memories of their 11-game winning run had quickly g",
+      "teams": [
+        "Germany"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "94841e86a474",
+      "title": "What were the most-read Scottish sport stories of 2026?",
+      "url": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o",
+      "source": "BBC Sport",
+      "published_at": "2026-12-31T11:04:13+00:00",
+      "summary": "With a packed year for Scottish sport coming to an end, BBC Scotland looks back at our most-read stories of 2026.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "e58ad33ec7ff",
+      "title": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
+      "url": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino",
+      "source": "ESPN",
+      "published_at": "2026-12-31T09:49:05+00:00",
+      "summary": "A World Cup on home soil, a coaching change, and the arrival of a new generational talent: The USMNT had a lot to look back on in 2026.",
+      "teams": [
+        "USA"
       ],
       "is_injury_related": false
     },
@@ -44,19 +119,6 @@
       "is_injury_related": true
     },
     {
-      "id": "bc2c3a866e36",
-      "title": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
-      "url": "https://www.theguardian.com/football/2026/dec/30/scottish-premiership-rangers-dundee-camilo-duran-celtic-aberdeen-motherwell-hibernian-st-mirren",
-      "source": "The Guardian",
-      "published_at": "2026-12-30T22:29:47+00:00",
-      "summary": "Leaders win 3-0 at Ibrox after Owen Goodman sent off Durán double helps Celtic edge out Dundee United Relentless Rangers warmed up for Sunday’s top-of-the-table clash with Celtic by sweeping aside 10-man Dundee 3-0 at Ibrox. Owen Goodman, the Dundee goalkeeper, was sent off in bi",
-      "teams": [
-        "South Korea",
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "a5168b5a3562",
       "title": "Manager ins and outs - 2026-27",
       "url": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo",
@@ -66,18 +128,6 @@
       "teams": [
         "Scotland",
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "3488f87152c0",
-      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-      "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-      "source": "The Guardian",
-      "published_at": "2026-12-30T15:43:44+00:00",
-      "summary": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accident near ⁠the coastal ",
-      "teams": [
-        "Brazil"
       ],
       "is_injury_related": false
     },
@@ -94,6 +144,18 @@
         "England"
       ],
       "is_injury_related": false
+    },
+    {
+      "id": "e202a3e64d1f",
+      "title": "Highs, lows & controversy - Scottish sport 2026 in pictures",
+      "url": "https://www.bbc.co.uk/sport/articles/c8qlqq9wk60eo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-30T12:27:57+00:00",
+      "summary": "From Scotland's World Cup return to the Commonwealth Games in Glasgow, here are the pictures that tell the story of 2026 in Scottish sport.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": true
     },
     {
       "id": "8037565345e0",
