@@ -1,10 +1,23 @@
 {
-  "generated_at": "2026-12-30T21:16:20.327042+00:00",
+  "generated_at": "2026-12-31T02:33:31.583882+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "bc2c3a866e36",
+      "title": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
+      "url": "https://www.theguardian.com/football/2026/dec/30/scottish-premiership-rangers-dundee-camilo-duran-celtic-aberdeen-motherwell-hibernian-st-mirren",
+      "source": "The Guardian",
+      "published_at": "2026-12-30T22:29:47+00:00",
+      "summary": "Leaders win 3-0 at Ibrox after Owen Goodman sent off Durán double helps Celtic edge out Dundee United Relentless Rangers warmed up for Sunday’s top-of-the-table clash with Celtic by sweeping aside 10-man Dundee 3-0 at Ibrox. Owen Goodman, the Dundee goalkeeper, was sent off in bi",
+      "teams": [
+        "South Korea",
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
     {
       "id": "a5168b5a3562",
       "title": "Manager ins and outs - 2026-27",
@@ -82,18 +95,6 @@
       "is_injury_related": false
     },
     {
-      "id": "8227ab1dc6c8",
-      "title": "Is O'Neill losing his magic touch? Scottish Premiership key questions",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq200gxy4r3jo",
-      "source": "BBC Sport",
-      "published_at": "2026-12-29T22:01:57+00:00",
-      "summary": "What should we look out for in Wednesday's six Scottish Premiership fixtures?",
-      "teams": [
-        "Scotland"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "c148e05d9fc9",
       "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
       "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
@@ -132,17 +133,80 @@
       "is_injury_related": false
     },
     {
-      "id": "95f21e347a50",
-      "title": "The 13 rules of being a good football captain: stay calm, keep learning and never skip karaoke",
-      "url": "https://www.theguardian.com/sport/2026/dec/28/13-rules-of-being-good-captain-barry-smith-dundee",
+      "id": "a32f0e965ba9",
+      "title": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for FA | Joey Lynch",
+      "url": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
       "source": "The Guardian",
-      "published_at": "2026-12-28T14:00:24+00:00",
-      "summary": "Barry Smith captained Dundee with distinction for over a decade and channelled those skills into management at the club. This is his guide to leadership By Nutmeg magazine Barry Smith (c). Those brackets appeared beside Smith’s name on every Dundee FC team sheet for a decade. The",
+      "published_at": "2026-12-28T14:00:21+00:00",
+      "summary": "The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a homegrown replacement Throughout his coaching career, Tony Popovic has always kept his cards close to his chest. What goes on inside camp is sacrosanct, with outsiders kept at arm’s len",
       "teams": [
-        "Scotland",
-        "Argentina"
+        "Australia"
       ],
       "is_injury_related": true
+    },
+    {
+      "id": "4909f1308623",
+      "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+      "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+      "source": "The Guardian",
+      "published_at": "2026-12-27T19:37:18+00:00",
+      "summary": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest When the pitchside announcer declares Old&nbsp;Trafford as “the Theatre of Dreams” there are many raised eyebrows considering the football Manchester United supporters ha",
+      "teams": [
+        "Argentina"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "6db657553859",
+      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+      "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+      "source": "The Guardian",
+      "published_at": "2026-12-26T20:00:30+00:00",
+      "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going i",
+      "teams": [
+        "Mexico",
+        "Egypt",
+        "Argentina",
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "ec79a6e10968",
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "source": "The Guardian",
+      "published_at": "2026-12-25T22:30:04+00:00",
+      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c",
+      "teams": [
+        "Switzerland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "7598a28f1c87",
+      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+      "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+      "source": "The Guardian",
+      "published_at": "2026-12-25T11:00:51+00:00",
+      "summary": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and u",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "8b847a34814e",
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+      "source": "The Guardian",
+      "published_at": "2026-12-24T12:00:26+00:00",
+      "summary": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the Sout",
+      "teams": [
+        "Brazil",
+        "Uruguay"
+      ],
+      "is_injury_related": false
     },
     {
       "id": "85c7460280a5",
@@ -159,19 +223,6 @@
       "is_injury_related": false
     },
     {
-      "id": "e7ac6fa0b563",
-      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
-      "url": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
-      "source": "The Guardian",
-      "published_at": "2026-12-23T13:05:42+00:00",
-      "summary": "34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin du",
-      "teams": [
-        "Brazil",
-        "Netherlands"
-      ],
-      "is_injury_related": false
-    },
-    {
       "id": "883aa71775a6",
       "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
       "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
@@ -180,18 +231,6 @@
       "summary": "After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea legend’s summer 2026",
       "teams": [
         "Australia"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "b3c6daa54899",
-      "title": "After review: a clear and obvious history of football’s first decade with VAR",
-      "url": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
-      "source": "The Guardian",
-      "published_at": "2026-12-23T06:00:25+00:00",
-      "summary": "From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years Ten years of VAR: which decisions angered or delighted you? In 2016, a new era emerged cautiously into life. In March, the International Football Association ",
-      "teams": [
-        "Netherlands"
       ],
       "is_injury_related": false
     },
@@ -214,30 +253,6 @@
       "source": "BBC Sport",
       "published_at": "2026-12-22T16:41:08+00:00",
       "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-      "teams": [
-        "Spain"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "aaa9d9bd7d24",
-      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-      "source": "The Guardian",
-      "published_at": "2026-12-22T15:57:53+00:00",
-      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s",
-      "teams": [
-        "Argentina"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "fe2ab5ae4dc9",
-      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
-      "source": "The Guardian",
-      "published_at": "2026-12-22T15:47:35+00:00",
-      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final",
       "teams": [
         "Spain"
       ],
@@ -292,20 +307,6 @@
         "England"
       ],
       "is_injury_related": true
-    },
-    {
-      "id": "f53a32797357",
-      "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
-      "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
-      "source": "The Guardian",
-      "published_at": "2026-12-18T19:45:27+00:00",
-      "summary": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. Everybody seems to like him. He comes across as a guy who would be good to his family. Chances ",
-      "teams": [
-        "USA",
-        "Belgium",
-        "Portugal"
-      ],
-      "is_injury_related": false
     }
   ]
 }
