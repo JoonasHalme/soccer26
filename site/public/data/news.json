@@ -1,10 +1,48 @@
 {
-  "generated_at": "2026-12-31T02:33:31.583882+00:00",
+  "generated_at": "2026-12-31T10:39:31.989831+00:00",
   "sources": [
     "BBC Sport",
     "The Guardian"
   ],
   "items": [
+    {
+      "id": "1520d9af1dc9",
+      "title": "Hibs' Elding linked with Bologna - gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqy00xgp9l0zo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-31T09:18:11+00:00",
+      "summary": "Hibs forward linked with Italian club as Scottish Premiership clubs agree new TV deal.",
+      "teams": [
+        "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "723497f6da44",
+      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo",
+      "source": "BBC Sport",
+      "published_at": "2026-12-31T07:56:20+00:00",
+      "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+      "teams": [
+        "Mexico"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "babed0597376",
+      "title": "January transfer window 2027: what every Premier League club wants",
+      "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+      "source": "The Guardian",
+      "published_at": "2026-12-31T07:00:46+00:00",
+      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the d",
+      "teams": [
+        "Brazil",
+        "Spain",
+        "Norway"
+      ],
+      "is_injury_related": true
+    },
     {
       "id": "bc2c3a866e36",
       "title": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
@@ -58,18 +96,6 @@
       "is_injury_related": false
     },
     {
-      "id": "34fc6d58dcb8",
-      "title": "Freedman leaves role amid Premier League return links",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o",
-      "source": "BBC Sport",
-      "published_at": "2026-12-30T11:47:56+00:00",
-      "summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
-      "teams": [
-        "Saudi Arabia"
-      ],
-      "is_injury_related": true
-    },
-    {
       "id": "8037565345e0",
       "title": "How a South African teenager ended up playing with England's 1966 winners",
       "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o",
@@ -91,19 +117,6 @@
       "summary": "A new book explores how a TV show broadened football’s appeal single-handed, just in time for England to win the World Cup In 1964, the BBC launched a new channel. BBC2 was created with a remit to offer greater experimentation, supported by a better-quality picture with cameras u",
       "teams": [
         "England"
-      ],
-      "is_injury_related": false
-    },
-    {
-      "id": "c148e05d9fc9",
-      "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
-      "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
-      "source": "The Guardian",
-      "published_at": "2026-12-29T10:00:46+00:00",
-      "summary": "The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tour",
-      "teams": [
-        "Brazil",
-        "Sweden"
       ],
       "is_injury_related": false
     },
