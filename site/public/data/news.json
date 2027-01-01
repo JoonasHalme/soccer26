@@ -1,21 +1,70 @@
 {
-  "generated_at": "2027-01-01T17:17:50.043027+00:00",
+  "generated_at": "2027-01-01T23:30:29.102565+00:00",
   "sources": [
     "BBC Sport",
-    "The Guardian"
+    "The Guardian",
+    "ESPN"
   ],
   "items": [
     {
-      "id": "0b39a4c25407",
-      "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
-      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+      "id": "126d76a59058",
+      "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+      "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
       "source": "The Guardian",
-      "published_at": "2027-01-01T17:09:47+00:00",
-      "summary": "⚽ All the latest news and updates on busy day of games ⚽ Today’s fixtures | Tables | And you can email Michael January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first foot",
+      "published_at": "2027-01-01T23:20:45+00:00",
+      "summary": "Leeds had a transformative year in 2026 but on the evidence of the opening night of the new year, 2027 is shaping up to be seismic. This time 12 months ago, surviving relegation was the target for Daniel Farke’s side but now the goals are much loftier, and much more exciting. The",
+      "teams": [
+        "England"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "41ccf455247d",
+      "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po",
+      "source": "BBC Sport",
+      "published_at": "2027-01-01T20:17:58+00:00",
+      "summary": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
       "teams": [
         "England"
       ],
       "is_injury_related": false
+    },
+    {
+      "id": "3c49aefef68c",
+      "title": "Sundowns striker Sales dies aged 24 after head injury in training",
+      "url": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales",
+      "source": "ESPN",
+      "published_at": "2027-01-01T19:53:08+00:00",
+      "summary": "Mamelodi Sundowns announced on Friday that Brazilian forward Arthur Sales has died aged 24, 13 days after sustaining a head injury in a collision during training.",
+      "teams": [
+        "Brazil"
+      ],
+      "is_injury_related": true
+    },
+    {
+      "id": "21d9267a146e",
+      "title": "Ronaldo, Al Nassr suffer title setback with Al Hilal loss; star subbed off",
+      "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal",
+      "source": "ESPN",
+      "published_at": "2027-01-01T19:53:08+00:00",
+      "summary": "Cristiano Ronaldo endured a frustrating start to 2027 as he was substituted late on in Al Nassr's 1-0 defeat to Saudi Pro League title rivals Al Hilal on Friday.",
+      "teams": [
+        "Saudi Arabia"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "14d50aa2344b",
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
+      "source": "BBC Sport",
+      "published_at": "2027-01-01T19:08:26+00:00",
+      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+      "teams": [
+        "Brazil"
+      ],
+      "is_injury_related": true
     },
     {
       "id": "eb45d52f4352",
@@ -45,18 +94,6 @@
       "is_injury_related": true
     },
     {
-      "id": "0f53c35f6a47",
-      "title": "Championship roundup: Millwall’s Mathis Servais adds to Wolves’ worries",
-      "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
-      "source": "The Guardian",
-      "published_at": "2027-01-01T14:58:43+00:00",
-      "summary": "Wolves’ winless run reaches five games in 2-0 defeat League Two fixture list hit by snow and rain Mathis Servais scored both goals as Millwall made it three wins in a row in the Championship by beating a spluttering Wolves 2-0 at the Den. Servais’s first season at Millwall has be",
-      "teams": [
-        "Belgium"
-      ],
-      "is_injury_related": true
-    },
-    {
       "id": "c2ef2243b562",
       "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
       "url": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
@@ -78,6 +115,18 @@
       "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
       "teams": [
         "Scotland"
+      ],
+      "is_injury_related": false
+    },
+    {
+      "id": "e58ad33ec7ff",
+      "title": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
+      "url": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino",
+      "source": "ESPN",
+      "published_at": "2027-01-01T10:33:03+00:00",
+      "summary": "A World Cup on home soil, a coaching change, and the arrival of a new generational talent: The USMNT had a lot to look back on in 2026.",
+      "teams": [
+        "USA"
       ],
       "is_injury_related": false
     },
